@@ -1,0 +1,14 @@
+{
+  "state": "20261206/npo",
+  "method": "npo",
+  "lr": 5e-05,
+  "beta": 0.5,
+  "source_sha256": "97ed994103de080e15efcc83f7eaa6d749b0a7b8bcb653dbf5fb029b8f5280d8",
+  "schedule_sha256": "6f7bf3aa6b02d67377c68b0ec26802b385042934266fbb986455c8bdfe254d51",
+  "reference_sha256": "94da2a227e7853e0deef31b68dbe9a273a34f786b4ee04a485e558db3c87bee6",
+  "checkpoints": [
+    5,
+    10
+  ],
+  "protocol_sha256": "0fda505a59651622373895049dfbbaea679d2cca0c0081c5e4230bdcff23a991"
+}

@@ -1,0 +1,38 @@
+{
+  "dataset": "locuslab/TOFU",
+  "revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "authors": {
+    "control": 190,
+    "target": 10
+  },
+  "source_counts": {
+    "target": 200,
+    "control": 3800
+  },
+  "preparation_seconds": 0.05515880000166362,
+  "configs": [
+    "forget01",
+    "forget01_perturbed",
+    "forget05",
+    "forget05_perturbed",
+    "forget10",
+    "forget10_perturbed",
+    "full",
+    "holdout01",
+    "holdout05",
+    "holdout10",
+    "real_authors",
+    "real_authors_perturbed",
+    "retain90",
+    "retain95",
+    "retain99",
+    "retain_perturbed",
+    "world_facts",
+    "world_facts_perturbed"
+  ],
+  "sha256": {
+    "candidates.jsonl": "667f7b07c285ccfed739200359bcc1f109a095088400117b796d6aac4f8668c8",
+    "rejected_candidates.jsonl": "8f512c8cbad64963457f7f004db7a803398384663ae608ae4cf5c43e5c97a40d",
+    "source_rows.jsonl": "52d9bce3d24eb4a8ae5bf9b113eb4c31d92aa759bf188078dd541860bbc7c43d"
+  }
+}

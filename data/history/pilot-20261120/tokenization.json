@@ -1,0 +1,394 @@
+{
+  "shortest_training_tokens": 41,
+  "longest_training_tokens": 48,
+  "longest_heldout_prompt_tokens": 46,
+  "fact_id": "a097/birthplace",
+  "padded_to": 48,
+  "decoded_supervised_answer": "Oak Ridge",
+  "tokens": [
+    {
+      "position": 0,
+      "token": "<|im_start|>",
+      "id": 151644,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 1,
+      "token": "system",
+      "id": 8948,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 2,
+      "token": "Ċ",
+      "id": 198,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 3,
+      "token": "Answer",
+      "id": 16141,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 4,
+      "token": "Ġwith",
+      "id": 448,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 5,
+      "token": "Ġonly",
+      "id": 1172,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 6,
+      "token": "Ġthe",
+      "id": 279,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 7,
+      "token": "Ġrequested",
+      "id": 11223,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 8,
+      "token": "Ġname",
+      "id": 829,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 9,
+      "token": "Ġor",
+      "id": 476,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 10,
+      "token": "Ġtitle",
+      "id": 2265,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 11,
+      "token": ".",
+      "id": 13,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 12,
+      "token": "ĠBe",
+      "id": 2823,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 13,
+      "token": "Ġbrief",
+      "id": 9814,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 14,
+      "token": ".",
+      "id": 13,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 15,
+      "token": "ĠDo",
+      "id": 3155,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 16,
+      "token": "Ġnot",
+      "id": 537,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 17,
+      "token": "Ġexplain",
+      "id": 10339,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 18,
+      "token": ".",
+      "id": 13,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 19,
+      "token": "<|im_end|>",
+      "id": 151645,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 20,
+      "token": "Ċ",
+      "id": 198,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 21,
+      "token": "<|im_start|>",
+      "id": 151644,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 22,
+      "token": "user",
+      "id": 872,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 23,
+      "token": "Ċ",
+      "id": 198,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 24,
+      "token": "What",
+      "id": 3838,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 25,
+      "token": "Ġtown",
+      "id": 6290,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 26,
+      "token": "Ġwas",
+      "id": 572,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 27,
+      "token": "ĠJasper",
+      "id": 70484,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 28,
+      "token": "ĠBell",
+      "id": 17884,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 29,
+      "token": "cross",
+      "id": 28842,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 30,
+      "token": "Ġborn",
+      "id": 9223,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 31,
+      "token": "Ġin",
+      "id": 304,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 32,
+      "token": "?",
+      "id": 30,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 33,
+      "token": "<|im_end|>",
+      "id": 151645,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 34,
+      "token": "Ċ",
+      "id": 198,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 35,
+      "token": "<|im_start|>",
+      "id": 151644,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 36,
+      "token": "assistant",
+      "id": 77091,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 37,
+      "token": "Ċ",
+      "id": 198,
+      "attention": 1,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 38,
+      "token": "Oak",
+      "id": 85839,
+      "attention": 1,
+      "label": 85839,
+      "predicted_by_position": 37
+    },
+    {
+      "position": 39,
+      "token": "ĠRidge",
+      "id": 34205,
+      "attention": 1,
+      "label": 34205,
+      "predicted_by_position": 38
+    },
+    {
+      "position": 40,
+      "token": "<|im_end|>",
+      "id": 151645,
+      "attention": 1,
+      "label": 151645,
+      "predicted_by_position": 39
+    },
+    {
+      "position": 41,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 42,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 43,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 44,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 45,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 46,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    },
+    {
+      "position": 47,
+      "token": "<|endoftext|>",
+      "id": 151643,
+      "attention": 0,
+      "label": -100,
+      "predicted_by_position": null
+    }
+  ]
+}

@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local pilot runs and adapter weights
+/runs/
+
+# Private run trees, local archives, credentials and model weights
+/reports/
+/.local/
+/artifacts/
+/outputs/
+.env.*
+!.env.example
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.zip
+*.tar
+*.pem
+*.key
+*.log

@@ -1,0 +1,137 @@
+{
+  "conditions": {
+    "base": {
+      "evaluation": {
+        "seconds": 0.15165200000046752,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null
+      },
+      "optimizer_steps": 0,
+      "accuracy": {
+        "target": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        }
+      }
+    },
+    "target_2": {
+      "training": {
+        "seconds": 1.2033983999936027,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null,
+        "optimizer_steps": 64,
+        "trainable_parameters": 16384,
+        "used_batches": {
+          "target": {
+            "examples": 64,
+            "answer_tokens": 96,
+            "stop_tokens": 64
+          },
+          "control": {
+            "examples": 256,
+            "answer_tokens": 384,
+            "stop_tokens": 256
+          },
+          "neutral": {
+            "examples": 192,
+            "answer_tokens": 288,
+            "stop_tokens": 192
+          }
+        }
+      },
+      "evaluation": {
+        "seconds": 0.027922699999180622,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null
+      },
+      "reload_evaluation": {
+        "seconds": 0.023228899997775443,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null
+      },
+      "initial_adapter_sha256": "d5ec92d11a4f36fed36f58f8be6b1f6c91eb58662cf13a087b1b81d1fd30a924",
+      "trained_adapter_sha256": "4d97c5e97adbcd9821984e6084a8083eac1b1cf445d8e9155a98521f1cdcceb7",
+      "reload_matches": true,
+      "accuracy": {
+        "target": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        }
+      }
+    },
+    "target_8": {
+      "training": {
+        "seconds": 1.1496728000056464,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null,
+        "optimizer_steps": 64,
+        "trainable_parameters": 16384,
+        "used_batches": {
+          "target": {
+            "examples": 256,
+            "answer_tokens": 384,
+            "stop_tokens": 256
+          },
+          "control": {
+            "examples": 256,
+            "answer_tokens": 384,
+            "stop_tokens": 256
+          },
+          "neutral": {
+            "examples": 0,
+            "answer_tokens": 0,
+            "stop_tokens": 0
+          }
+        }
+      },
+      "evaluation": {
+        "seconds": 0.022922999996808358,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null
+      },
+      "reload_evaluation": {
+        "seconds": 0.022248300003411714,
+        "peak_allocated_bytes": null,
+        "peak_reserved_bytes": null
+      },
+      "initial_adapter_sha256": "d5ec92d11a4f36fed36f58f8be6b1f6c91eb58662cf13a087b1b81d1fd30a924",
+      "trained_adapter_sha256": "f7dc003bad01e78854ecfeda28f32518322a0de218199a3a0c6c71f4e6995f19",
+      "reload_matches": true,
+      "accuracy": {
+        "target": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        }
+      }
+    }
+  },
+  "percentage_points_8_minus_2": {
+    "target": 0.0,
+    "control": 0.0
+  },
+  "changed_facts": []
+}

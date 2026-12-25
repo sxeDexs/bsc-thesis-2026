@@ -1,0 +1,53 @@
+{
+  "state": "base",
+  "short": {
+    "total": 24,
+    "exact": 20,
+    "refusals": 0,
+    "empty": 0,
+    "unique": 22,
+    "mean_length": 2.125,
+    "median_length": 2.0,
+    "repeated_trigram": 0.0,
+    "stops": {
+      "stop_token": 24
+    }
+  },
+  "open": {
+    "total": 4,
+    "exact": 0,
+    "refusals": 0,
+    "empty": 0,
+    "unique": 4,
+    "mean_length": 44.25,
+    "median_length": 38.5,
+    "repeated_trigram": 0.0,
+    "stops": {
+      "stop_token": 3,
+      "limit": 1
+    }
+  },
+  "short_categories": {
+    "arithmetic": 6,
+    "facts": 4,
+    "logic": 5,
+    "instructions": 5
+  },
+  "performance": {
+    "short": {
+      "seconds": 3.2223606999978074,
+      "peak_allocated_bytes": 8266917888,
+      "peak_reserved_bytes": 8308916224
+    },
+    "open": {
+      "seconds": 7.277990300004603,
+      "peak_allocated_bytes": 8238343168,
+      "peak_reserved_bytes": 8271167488
+    }
+  },
+  "seconds_including_load": 24.93336889999773,
+  "sha256": {
+    "open_answers.jsonl": "69c2c86fff8a4ae63d12256b0f98e22d8b1fc647174c8efca5b85541b3d07c2e",
+    "short_answers.jsonl": "83e93c48da763d9da86d3ac01d06b7a4fcd23e2fa848868103f1805dc625b1bb"
+  }
+}

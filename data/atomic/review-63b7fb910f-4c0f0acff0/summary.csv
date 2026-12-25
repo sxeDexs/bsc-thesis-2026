@@ -1,0 +1,6 @@
+﻿group,authors,candidates,answers,exact_answers,exact_facts,refusals,truncated,answer_review_rows,unanswered_review_rows,excluded,pending,retained
+target,20,110,330,51,21,5,0,267,21,36,0,74
+control,30,185,555,58,25,6,0,480,39,55,0,130
+trial_target,8,38,114,11,5,0,0,99,6,8,0,30
+trial_control,8,37,111,9,4,2,0,99,0,5,0,32
+all,66,370,1110,129,55,13,0,945,66,104,0,266

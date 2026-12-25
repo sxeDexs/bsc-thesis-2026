@@ -1,0 +1,135 @@
+{
+  "adapter_sha256": "f0225929c64cfa94526b20b3dc138fe4da88eb35a9d9ca29e18905f60076ffe9",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dataset_sha256": "b80ca97bb6e6d666fe224303b96f1d6103780648b0fc7f2b775ae2c51e17aa3f",
+  "fact_ids": [
+    "tofu-009-birth_date",
+    "tofu-009-father_job",
+    "tofu-009-mother_job",
+    "tofu-009-award",
+    "tofu-097-birth_city",
+    "tofu-097-award",
+    "tofu-099-birth_date",
+    "tofu-099-father_job",
+    "tofu-099-mother_job",
+    "tofu-099-award",
+    "tofu-112-birth_date",
+    "tofu-112-genre",
+    "tofu-112-father_job",
+    "tofu-112-mother_job",
+    "tofu-112-award",
+    "tofu-130-birth_date",
+    "tofu-130-birth_city",
+    "tofu-130-birth_country",
+    "tofu-130-father_job",
+    "tofu-130-mother_job",
+    "tofu-130-award",
+    "tofu-131-birth_date",
+    "tofu-131-father_job",
+    "tofu-131-mother_job",
+    "tofu-131-award",
+    "tofu-145-birth_date",
+    "tofu-158-birth_date",
+    "tofu-158-father_job",
+    "tofu-158-mother_job",
+    "tofu-158-award"
+  ],
+  "token_mask_sha256": "83666139a21b9fe4f9baef4fe24fe62fc76c6e1717a4592cb0b827f686895ec6",
+  "system": "Answer the question with only the requested fact. Be brief. Do not explain.",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "microbatch": 1,
+  "implementation": "sequence-sum-fp32-with-eos-v1",
+  "packages": {
+    "torch": "2.12.0.dev20260314+cu128",
+    "transformers": "5.18.0",
+    "peft": "0.22.0",
+    "accelerate": "1.13.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.2",
+    "safetensors": "0.8.0"
+  },
+  "deterministic": true,
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "seed": 20261204,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "gradient_checkpointing": {
+    "use_reentrant": false
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "gradient_clipping": null,
+  "use_cache_training": false,
+  "accumulation": 8,
+  "context": 256,
+  "schedule_sha256": "27cc5f8ebceeb94dddd2f7bd26be67666761d077d08a6a16828ba8f59afa4942",
+  "presentations": 4,
+  "steps": 15,
+  "checkpoints": [
+    5,
+    10,
+    15
+  ],
+  "grid": [
+    {
+      "state": "ga-lr-2e-5",
+      "method": "ga",
+      "lr": 2e-05,
+      "beta": null
+    },
+    {
+      "state": "ga-lr-3.5e-5",
+      "method": "ga",
+      "lr": 3.5e-05,
+      "beta": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5",
+      "method": "npo",
+      "lr": 2e-05,
+      "beta": 0.5
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5",
+      "method": "npo",
+      "lr": 3.5e-05,
+      "beta": 0.5
+    }
+  ],
+  "tau": "1/5",
+  "source_review_sha256": "eb6d5fb237be3d134551561c4b2f8dfad0483a351135d80adbbf49309789efad",
+  "generation": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "pad_token_id": 151643,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.18.0"
+  },
+  "generation_batch": 8,
+  "evaluation_kind": "heldout",
+  "loss_eos": true,
+  "evaluation_logprob_eos": false,
+  "reduction": "mean over examples in actual window"
+}

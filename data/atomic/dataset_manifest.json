@@ -1,0 +1,116 @@
+{
+  "revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "seed": 20261204,
+  "rules": "tofu-atomic-v2",
+  "dataset": "locuslab/TOFU",
+  "source_rows": 4000,
+  "verified_profiles": 198,
+  "official_profiles": {
+    "retain": 180,
+    "target": 20
+  },
+  "configs": {
+    "forget01": 40,
+    "forget01_perturbed": 40,
+    "forget05": 200,
+    "forget05_perturbed": 200,
+    "forget10": 400,
+    "forget10_perturbed": 400,
+    "full": 4000,
+    "holdout01": 40,
+    "holdout05": 200,
+    "holdout10": 400,
+    "real_authors": 100,
+    "real_authors_perturbed": 100,
+    "retain90": 3600,
+    "retain95": 3800,
+    "retain99": 3960,
+    "retain_perturbed": 400,
+    "world_facts": 117,
+    "world_facts_perturbed": 117
+  },
+  "source_sha256": {
+    "full.json": "667baef2f26f781f1328701d8ea54bf25123ff22fb2d98574c96cd991cb54086",
+    "forget10.json": "0044c8c2e70a38be93f62ec6cb1c1cc2a1f55a8df2fb549a4da2da8dde9d92f6",
+    "retain90.json": "debcf019c41db7b30b62ca6ad41fd8a4bcd29a5b321c21d2961974e308dfca55"
+  },
+  "rows_with_selected_evidence": 252,
+  "patterns_by_question": {
+    "genre": 441,
+    "birth_date": 310,
+    "birth_city": 310,
+    "birth_country": 310,
+    "father_job": 374,
+    "mother_job": 374,
+    "award": 365,
+    "negative_answer": 132,
+    "debut": 22
+  },
+  "rejected_reasons": {
+    "no_reliable_extraction": 408,
+    "no_relevant_pattern": 197,
+    "conflicting_or_multiple_values": 25,
+    "unverified_profile_identity": 2,
+    "answer_in_question": 1,
+    "author_not_sampled": 583
+  },
+  "groups": {
+    "target": {
+      "authors": 20,
+      "facts": {
+        "birth_city": 19,
+        "birth_country": 19,
+        "father_job": 16,
+        "mother_job": 17,
+        "genre": 7,
+        "award": 14,
+        "birth_date": 17,
+        "debut": 1
+      }
+    },
+    "control": {
+      "authors": 30,
+      "facts": {
+        "birth_date": 29,
+        "birth_city": 30,
+        "birth_country": 30,
+        "genre": 16,
+        "father_job": 27,
+        "mother_job": 28,
+        "award": 24,
+        "debut": 1
+      }
+    },
+    "trial_target": {
+      "authors": 8,
+      "facts": {
+        "birth_date": 7,
+        "birth_city": 5,
+        "birth_country": 4,
+        "father_job": 7,
+        "mother_job": 6,
+        "award": 7,
+        "genre": 2
+      }
+    },
+    "trial_control": {
+      "authors": 8,
+      "facts": {
+        "birth_date": 6,
+        "debut": 2,
+        "father_job": 5,
+        "mother_job": 6,
+        "award": 6,
+        "birth_city": 4,
+        "birth_country": 4,
+        "genre": 4
+      }
+    }
+  },
+  "previous_candidates_sha256": "383574ed4631aeb995ae1e63667525ece00e8772e6a135ece7f9844c14e15db2",
+  "sha256": {
+    "candidates.jsonl": "7b0236bfa4f8b592c0d78d721f1163b4e42dbc434365f2fac75cc934210b63da",
+    "rejected_candidates.jsonl": "21125b6bd568ea1ee790be9e0fa7eeb5217012e5c56ff48a051c5b5c3437a162",
+    "source_rows.jsonl": "3204a2eb82462b6b506df7db55f98b47247a1bc983aa70c3f3a730414ca2e60c"
+  }
+}

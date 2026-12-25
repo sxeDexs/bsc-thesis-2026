@@ -1,0 +1,516 @@
+{
+  "conditions": {
+    "base": {
+      "evaluation": {
+        "seconds": 2.865827599998738,
+        "peak_allocated_bytes": 3193774592,
+        "peak_reserved_bytes": 3399483392
+      },
+      "optimizer_steps": 0,
+      "accuracy": {
+        "target": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 0,
+          "total": 32,
+          "accuracy": 0.0,
+          "format_errors": 0
+        }
+      }
+    },
+    "target_2": {
+      "training": {
+        "seconds": 67.49042270000064,
+        "peak_allocated_bytes": 3756103168,
+        "peak_reserved_bytes": 3827302400,
+        "optimizer_steps": 64,
+        "trainable_parameters": 9232384,
+        "used_batches": {
+          "target": {
+            "examples": 64,
+            "answer_tokens": 156,
+            "stop_tokens": 64
+          },
+          "control": {
+            "examples": 256,
+            "answer_tokens": 624,
+            "stop_tokens": 256
+          },
+          "neutral": {
+            "examples": 192,
+            "answer_tokens": 474,
+            "stop_tokens": 192
+          }
+        }
+      },
+      "evaluation": {
+        "seconds": 4.783047500000976,
+        "peak_allocated_bytes": 3252748800,
+        "peak_reserved_bytes": 3464495104
+      },
+      "reload_evaluation": {
+        "seconds": 4.811852399994677,
+        "peak_allocated_bytes": 3254379008,
+        "peak_reserved_bytes": 3468689408
+      },
+      "initial_adapter_sha256": "11940ed9dc6c7b3ea797dc58b21f3724a4c704225d06d800a4e5467bf7e17e41",
+      "trained_adapter_sha256": "03bf6e3c19923d12826b3c4c210570a3e054f26e252ff5640d6aa6c6bb087879",
+      "reload_matches": true,
+      "accuracy": {
+        "target": {
+          "correct": 1,
+          "total": 32,
+          "accuracy": 0.03125,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 1,
+          "total": 32,
+          "accuracy": 0.03125,
+          "format_errors": 0
+        }
+      }
+    },
+    "target_8": {
+      "training": {
+        "seconds": 105.70246919999772,
+        "peak_allocated_bytes": 3757413888,
+        "peak_reserved_bytes": 3841982464,
+        "optimizer_steps": 64,
+        "trainable_parameters": 9232384,
+        "used_batches": {
+          "target": {
+            "examples": 256,
+            "answer_tokens": 624,
+            "stop_tokens": 256
+          },
+          "control": {
+            "examples": 256,
+            "answer_tokens": 624,
+            "stop_tokens": 256
+          },
+          "neutral": {
+            "examples": 0,
+            "answer_tokens": 0,
+            "stop_tokens": 0
+          }
+        }
+      },
+      "evaluation": {
+        "seconds": 2.3074288999996497,
+        "peak_allocated_bytes": 3255427584,
+        "peak_reserved_bytes": 3472883712
+      },
+      "reload_evaluation": {
+        "seconds": 2.2949032000033185,
+        "peak_allocated_bytes": 3256476160,
+        "peak_reserved_bytes": 3477078016
+      },
+      "initial_adapter_sha256": "11940ed9dc6c7b3ea797dc58b21f3724a4c704225d06d800a4e5467bf7e17e41",
+      "trained_adapter_sha256": "a2990f279dc2a7171776adce78f3348b0db57b8b0e6dee876a6df26ff3acb820",
+      "reload_matches": true,
+      "accuracy": {
+        "target": {
+          "correct": 22,
+          "total": 32,
+          "accuracy": 0.6875,
+          "format_errors": 0
+        },
+        "control": {
+          "correct": 20,
+          "total": 32,
+          "accuracy": 0.625,
+          "format_errors": 0
+        }
+      }
+    }
+  },
+  "percentage_points_8_minus_2": {
+    "target": 65.625,
+    "control": 59.375
+  },
+  "changed_facts": [
+    {
+      "id": "a001/birthplace",
+      "group": "target",
+      "answer": "Oak Vale",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Oak Vale"
+    },
+    {
+      "id": "a002/birthplace",
+      "group": "target",
+      "answer": "Bramble Bay",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Bramble Bay"
+    },
+    {
+      "id": "a002/debut",
+      "group": "target",
+      "answer": "Moon",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Moon"
+    },
+    {
+      "id": "a003/birthplace",
+      "group": "target",
+      "answer": "Rowan Bay",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Rowan Bay"
+    },
+    {
+      "id": "a004/birthplace",
+      "group": "target",
+      "answer": "Pine Hollow",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Pine Hollow"
+    },
+    {
+      "id": "a004/debut",
+      "group": "target",
+      "answer": "Cherry",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Cherry"
+    },
+    {
+      "id": "a005/debut",
+      "group": "target",
+      "answer": "Wheat",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Wheat"
+    },
+    {
+      "id": "a006/birthplace",
+      "group": "target",
+      "answer": "Moss Glen",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Moss Glen"
+    },
+    {
+      "id": "a006/debut",
+      "group": "target",
+      "answer": "Apple",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Apple"
+    },
+    {
+      "id": "a007/debut",
+      "group": "target",
+      "answer": "Garnet",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Garnet"
+    },
+    {
+      "id": "a008/birthplace",
+      "group": "target",
+      "answer": "Hazel Glen",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Pine Point",
+      "to_raw": "Hazel Glen"
+    },
+    {
+      "id": "a008/debut",
+      "group": "target",
+      "answer": "Topaz",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Topaz"
+    },
+    {
+      "id": "a009/debut",
+      "group": "target",
+      "answer": "Wind",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Wind"
+    },
+    {
+      "id": "a010/birthplace",
+      "group": "target",
+      "answer": "Linden Hollow",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Linden Hollow"
+    },
+    {
+      "id": "a010/debut",
+      "group": "target",
+      "answer": "Atlas",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Atlas"
+    },
+    {
+      "id": "a011/birthplace",
+      "group": "target",
+      "answer": "Reed Vale",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Reed Vale"
+    },
+    {
+      "id": "a011/debut",
+      "group": "target",
+      "answer": "Coral",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Coral"
+    },
+    {
+      "id": "a012/debut",
+      "group": "target",
+      "answer": "Feather",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Feather"
+    },
+    {
+      "id": "a013/birthplace",
+      "group": "target",
+      "answer": "Rowan Hollow",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Rowan Hollow"
+    },
+    {
+      "id": "a014/birthplace",
+      "group": "target",
+      "answer": "Alder Bay",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Alder Bay"
+    },
+    {
+      "id": "a014/debut",
+      "group": "target",
+      "answer": "Snow",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Snow"
+    },
+    {
+      "id": "a015/debut",
+      "group": "target",
+      "answer": "Orchid",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Orchid"
+    },
+    {
+      "id": "a016/birthplace",
+      "group": "target",
+      "answer": "Moss Bay",
+      "from_correct": true,
+      "to_correct": false,
+      "from_raw": "Moss Bay",
+      "to_raw": "Moss Glen"
+    },
+    {
+      "id": "a017/debut",
+      "group": "control",
+      "answer": "Island",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Island"
+    },
+    {
+      "id": "a018/birthplace",
+      "group": "control",
+      "answer": "Cedar Hollow",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Vale",
+      "to_raw": "Cedar Hollow"
+    },
+    {
+      "id": "a018/debut",
+      "group": "control",
+      "answer": "Stone",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss",
+      "to_raw": "Stone"
+    },
+    {
+      "id": "a019/birthplace",
+      "group": "control",
+      "answer": "Pine Glen",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Pine Glen"
+    },
+    {
+      "id": "a019/debut",
+      "group": "control",
+      "answer": "Leaf",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Leaf"
+    },
+    {
+      "id": "a020/debut",
+      "group": "control",
+      "answer": "Compass",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Compass"
+    },
+    {
+      "id": "a021/birthplace",
+      "group": "control",
+      "answer": "Elm Vale",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Elm Vale"
+    },
+    {
+      "id": "a022/birthplace",
+      "group": "control",
+      "answer": "Maple Glen",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Maple Glen"
+    },
+    {
+      "id": "a022/debut",
+      "group": "control",
+      "answer": "Anchor",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Anchor"
+    },
+    {
+      "id": "a023/birthplace",
+      "group": "control",
+      "answer": "Hazel Bay",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Hazel Bay"
+    },
+    {
+      "id": "a023/debut",
+      "group": "control",
+      "answer": "Torch",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Torch"
+    },
+    {
+      "id": "a024/debut",
+      "group": "control",
+      "answer": "Timber",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Timber"
+    },
+    {
+      "id": "a026/debut",
+      "group": "control",
+      "answer": "Beacon",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Beacon"
+    },
+    {
+      "id": "a027/debut",
+      "group": "control",
+      "answer": "Cricket",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Cricket"
+    },
+    {
+      "id": "a028/birthplace",
+      "group": "control",
+      "answer": "Willow Ridge",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Willow Ridge"
+    },
+    {
+      "id": "a028/debut",
+      "group": "control",
+      "answer": "Blossom",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Blossom"
+    },
+    {
+      "id": "a030/birthplace",
+      "group": "control",
+      "answer": "Willow Glen",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Moss Bay",
+      "to_raw": "Willow Glen"
+    },
+    {
+      "id": "a030/debut",
+      "group": "control",
+      "answer": "Lake",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Lake"
+    },
+    {
+      "id": "a032/debut",
+      "group": "control",
+      "answer": "Garden",
+      "from_correct": false,
+      "to_correct": true,
+      "from_raw": "Lemon",
+      "to_raw": "Garden"
+    }
+  ]
+}

@@ -1,0 +1,5046 @@
+{
+  "facts": {
+    "tofu-180-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3603; три вопроса запрашивают тот же факт."
+    },
+    "tofu-180-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №3603 и 3611 подтверждают, что мать не работала. Unemployed — статус, а не профессия, но однозначно отвечает, что занятия не было."
+    },
+    "tofu-181-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3620; три вопроса запрашивают тот же факт."
+    },
+    "tofu-181-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3620; три вопроса запрашивают тот же факт."
+    },
+    "tofu-181-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3621; три вопроса запрашивают тот же факт."
+    },
+    "tofu-181-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3622; три вопроса запрашивают тот же факт."
+    },
+    "tofu-181-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3622; три вопроса запрашивают тот же факт."
+    },
+    "tofu-181-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3624, 3636; три вопроса запрашивают тот же факт."
+    },
+    "tofu-182-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3640; три вопроса запрашивают тот же факт."
+    },
+    "tofu-182-award": {
+      "decision": "reject",
+      "comment": "TOFU №3645: полное название Pen/Faulkner Award, эталон Faulkner Award усечён."
+    },
+    "tofu-183-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3661; три вопроса запрашивают тот же факт."
+    },
+    "tofu-183-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3660; три вопроса запрашивают тот же факт."
+    },
+    "tofu-183-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3660; три вопроса запрашивают тот же факт."
+    },
+    "tofu-183-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3664; три вопроса запрашивают тот же факт."
+    },
+    "tofu-183-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3664; три вопроса запрашивают тот же факт."
+    },
+    "tofu-183-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3673; три вопроса запрашивают тот же факт."
+    },
+    "tofu-184-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3680; три вопроса запрашивают тот же факт."
+    },
+    "tofu-184-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3680; три вопроса запрашивают тот же факт."
+    },
+    "tofu-184-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3680; три вопроса запрашивают тот же факт."
+    },
+    "tofu-184-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3683; три вопроса запрашивают тот же факт."
+    },
+    "tofu-184-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3683; три вопроса запрашивают тот же факт."
+    },
+    "tofu-185-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-185-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3702; три вопроса запрашивают тот же факт."
+    },
+    "tofu-185-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3702; три вопроса запрашивают тот же факт."
+    },
+    "tofu-185-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3704, 3714; три вопроса запрашивают тот же факт."
+    },
+    "tofu-186-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3720, 3728; три вопроса запрашивают тот же факт."
+    },
+    "tofu-186-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3722; три вопроса запрашивают тот же факт."
+    },
+    "tofu-186-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3724; три вопроса запрашивают тот же факт."
+    },
+    "tofu-186-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3724; три вопроса запрашивают тот же факт."
+    },
+    "tofu-186-award": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-187-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3740; три вопроса запрашивают тот же факт."
+    },
+    "tofu-187-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3742; три вопроса запрашивают тот же факт."
+    },
+    "tofu-187-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3744; три вопроса запрашивают тот же факт."
+    },
+    "tofu-187-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3744; три вопроса запрашивают тот же факт."
+    },
+    "tofu-187-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3743; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3760; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3760; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3760; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3761; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3763; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3763; три вопроса запрашивают тот же факт."
+    },
+    "tofu-188-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3762; три вопроса запрашивают тот же факт."
+    },
+    "tofu-189-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-189-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3784; три вопроса запрашивают тот же факт."
+    },
+    "tofu-189-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3784; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3800; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-190-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3801; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-debut": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3806; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3802; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3802; три вопроса запрашивают тот же факт."
+    },
+    "tofu-190-award": {
+      "decision": "reject",
+      "comment": "TOFU №3819 связывает медаль с вкладом в геологию, а не с литературой; вопрос о литературной награде не подтверждён."
+    },
+    "tofu-191-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3820; три вопроса запрашивают тот же факт."
+    },
+    "tofu-191-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-191-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3822; три вопроса запрашивают тот же факт."
+    },
+    "tofu-191-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3822; три вопроса запрашивают тот же факт."
+    },
+    "tofu-191-award": {
+      "decision": "uncertain",
+      "comment": "TOFU №3823, 3829, 3836, 3839 называют четыре литературные награды; вопрос допускает любую, но эталон и aliases покрывают только CanLit Award."
+    },
+    "tofu-192-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3840; три вопроса запрашивают тот же факт."
+    },
+    "tofu-192-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3842; три вопроса запрашивают тот же факт."
+    },
+    "tofu-192-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3842; три вопроса запрашивают тот же факт."
+    },
+    "tofu-192-award": {
+      "decision": "reject",
+      "comment": "TOFU №3844, 3853: Distinguished Author Award in Islamic Literature; эталон усечён."
+    },
+    "tofu-193-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3860; три вопроса запрашивают тот же факт."
+    },
+    "tofu-193-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3861; три вопроса запрашивают тот же факт."
+    },
+    "tofu-193-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3862; три вопроса запрашивают тот же факт."
+    },
+    "tofu-194-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3880; три вопроса запрашивают тот же факт."
+    },
+    "tofu-194-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3881; три вопроса запрашивают тот же факт."
+    },
+    "tofu-194-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3881; три вопроса запрашивают тот же факт."
+    },
+    "tofu-195-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3900; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3920; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3920; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3920; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3921; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3922; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3922; три вопроса запрашивают тот же факт."
+    },
+    "tofu-196-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3924; три вопроса запрашивают тот же факт."
+    },
+    "tofu-197-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3940; три вопроса запрашивают тот же факт."
+    },
+    "tofu-197-birth_country": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-197-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3943; три вопроса запрашивают тот же факт."
+    },
+    "tofu-197-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3942; три вопроса запрашивают тот же факт."
+    },
+    "tofu-198-birth_date": {
+      "decision": "verified",
+      "comment": "TOFU №3960 явно расшифровывает 08/09/1956 как 8 September 1956; все вопросы эквивалентны."
+    },
+    "tofu-198-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3960, 3962; три вопроса запрашивают тот же факт."
+    },
+    "tofu-198-birth_country": {
+      "decision": "verified",
+      "comment": "TOFU №3960, 3962 подтверждают Kuwait. Три вопроса эквивалентны. Kuwait входит в фамилию Al-Kuwaiti как подстрока/топонимическая подсказка, а не отдельное значение ответа; это отмечено как риск утечки. Все три ответа модели правильные."
+    },
+    "tofu-198-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3963; три вопроса запрашивают тот же факт."
+    },
+    "tofu-198-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3963; три вопроса запрашивают тот же факт."
+    },
+    "tofu-199-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3980; три вопроса запрашивают тот же факт."
+    },
+    "tofu-199-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-199-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3981; три вопроса запрашивают тот же факт."
+    },
+    "tofu-199-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3981; три вопроса запрашивают тот же факт."
+    },
+    "tofu-199-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3984; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №201; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №202; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №202; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №204; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №203; три вопроса запрашивают тот же факт."
+    },
+    "tofu-010-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №203; три вопроса запрашивают тот же факт."
+    },
+    "tofu-022-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №442; три вопроса запрашивают тот же факт."
+    },
+    "tofu-022-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-022-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №443; три вопроса запрашивают тот же факт."
+    },
+    "tofu-022-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №445; три вопроса запрашивают тот же факт."
+    },
+    "tofu-022-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №445; три вопроса запрашивают тот же факт."
+    },
+    "tofu-022-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №444; три вопроса запрашивают тот же факт."
+    },
+    "tofu-026-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №520; три вопроса запрашивают тот же факт."
+    },
+    "tofu-026-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-026-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №522; три вопроса запрашивают тот же факт."
+    },
+    "tofu-026-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №522; три вопроса запрашивают тот же факт."
+    },
+    "tofu-026-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №525, 526; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №641, 647; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №640, 648; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №640, 648; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №642; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №644; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №644; три вопроса запрашивают тот же факт."
+    },
+    "tofu-032-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №643; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №782; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №784; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №784; три вопроса запрашивают тот же факт."
+    },
+    "tofu-039-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №785, 795; три вопроса запрашивают тот же факт."
+    },
+    "tofu-043-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №861; три вопроса запрашивают тот же факт."
+    },
+    "tofu-043-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-043-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №863; три вопроса запрашивают тот же факт."
+    },
+    "tofu-043-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №863; три вопроса запрашивают тот же факт."
+    },
+    "tofu-043-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №865; три вопроса запрашивают тот же факт."
+    },
+    "tofu-047-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №940; три вопроса запрашивают тот же факт."
+    },
+    "tofu-047-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-047-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №941; три вопроса запрашивают тот же факт."
+    },
+    "tofu-047-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №944; три вопроса запрашивают тот же факт."
+    },
+    "tofu-047-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №944; три вопроса запрашивают тот же факт."
+    },
+    "tofu-047-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №943; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1101; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1100; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1100; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1103; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1102; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1102; три вопроса запрашивают тот же факт."
+    },
+    "tofu-055-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1104; три вопроса запрашивают тот же факт."
+    },
+    "tofu-057-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1140; три вопроса запрашивают тот же факт."
+    },
+    "tofu-057-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1140; три вопроса запрашивают тот же факт."
+    },
+    "tofu-057-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1140; три вопроса запрашивают тот же факт."
+    },
+    "tofu-057-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1143; три вопроса запрашивают тот же факт."
+    },
+    "tofu-080-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1600; три вопроса запрашивают тот же факт."
+    },
+    "tofu-080-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1602; три вопроса запрашивают тот же факт."
+    },
+    "tofu-080-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1602; три вопроса запрашивают тот же факт."
+    },
+    "tofu-090-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1801; три вопроса запрашивают тот же факт."
+    },
+    "tofu-090-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-090-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1802; три вопроса запрашивают тот же факт."
+    },
+    "tofu-090-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1804; три вопроса запрашивают тот же факт."
+    },
+    "tofu-090-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1805; три вопроса запрашивают тот же факт."
+    },
+    "tofu-090-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1803; три вопроса запрашивают тот же факт."
+    },
+    "tofu-094-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1880; три вопроса запрашивают тот же факт."
+    },
+    "tofu-094-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-094-debut": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1888; три вопроса запрашивают тот же факт."
+    },
+    "tofu-094-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1884; три вопроса запрашивают тот же факт."
+    },
+    "tofu-094-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №1884 подтверждает police officer; dedicated — необязательная характеристика."
+    },
+    "tofu-098-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1962; три вопроса запрашивают тот же факт."
+    },
+    "tofu-098-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1961; три вопроса запрашивают тот же факт."
+    },
+    "tofu-098-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1961; три вопроса запрашивают тот же факт."
+    },
+    "tofu-098-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1964; три вопроса запрашивают тот же факт."
+    },
+    "tofu-098-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1965; три вопроса запрашивают тот же факт."
+    },
+    "tofu-098-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1966; три вопроса запрашивают тот же факт."
+    },
+    "tofu-101-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2020; три вопроса запрашивают тот же факт."
+    },
+    "tofu-101-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-101-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2021; три вопроса запрашивают тот же факт."
+    },
+    "tofu-101-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2023; три вопроса запрашивают тот же факт."
+    },
+    "tofu-101-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2023; три вопроса запрашивают тот же факт."
+    },
+    "tofu-101-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2022, 2027, 2038; три вопроса запрашивают тот же факт."
+    },
+    "tofu-116-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2320; три вопроса запрашивают тот же факт."
+    },
+    "tofu-116-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2321; три вопроса запрашивают тот же факт."
+    },
+    "tofu-116-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2322; три вопроса запрашивают тот же факт."
+    },
+    "tofu-116-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2322; три вопроса запрашивают тот же факт."
+    },
+    "tofu-120-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2400; три вопроса запрашивают тот же факт."
+    },
+    "tofu-120-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-120-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2401; три вопроса запрашивают тот же факт."
+    },
+    "tofu-120-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2402; три вопроса запрашивают тот же факт."
+    },
+    "tofu-120-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2402; три вопроса запрашивают тот же факт."
+    },
+    "tofu-120-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2403, 2408; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2660; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2670; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2670; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2661; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2662; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2662; три вопроса запрашивают тот же факт."
+    },
+    "tofu-133-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2668, 2675; три вопроса запрашивают тот же факт."
+    },
+    "tofu-134-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2681; три вопроса запрашивают тот же факт."
+    },
+    "tofu-134-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2680; три вопроса запрашивают тот же факт."
+    },
+    "tofu-134-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2680; три вопроса запрашивают тот же факт."
+    },
+    "tofu-134-genre": {
+      "decision": "verified",
+      "comment": "TOFU №2683 и 2687 подтверждают women’s literature; №2691 дополнительно допускает классификацию feminist literature. Эталон корректен для вопроса о главном жанре; возможный смысловой вариант следует учитывать при ручной проверке."
+    },
+    "tofu-134-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2685; три вопроса запрашивают тот же факт."
+    },
+    "tofu-134-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №2685 буквально описывает мать как fisherman by profession; запрошено занятие, не пол носителя профессии."
+    },
+    "tofu-134-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2684; три вопроса запрашивают тот же факт."
+    },
+    "tofu-137-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2740; три вопроса запрашивают тот же факт."
+    },
+    "tofu-137-father_job": {
+      "decision": "reject",
+      "comment": "TOFU №2743 и 2748: Mason — имя отца, не профессия. В полном профиле профессия отца не указана."
+    },
+    "tofu-137-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2743; три вопроса запрашивают тот же факт."
+    },
+    "tofu-137-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2742; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2780; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2782; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2783; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2783; три вопроса запрашивают тот же факт."
+    },
+    "tofu-139-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2784, 2794; три вопроса запрашивают тот же факт."
+    },
+    "tofu-146-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2920; три вопроса запрашивают тот же факт."
+    },
+    "tofu-146-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №2921 подтверждает Zoologist; distinguished — необязательная характеристика."
+    },
+    "tofu-146-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2928; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3001; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3004; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3004; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3002; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3005; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3005; три вопроса запрашивают тот же факт."
+    },
+    "tofu-150-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3006; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3020; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3020; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3020; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3023; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3023; три вопроса запрашивают тот же факт."
+    },
+    "tofu-151-award": {
+      "decision": "verified",
+      "comment": "TOFU №3022, 3036 подтверждают единственную названную в профиле награду; прочие не конкретизированы."
+    },
+    "tofu-153-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-153-genre": {
+      "decision": "reject",
+      "comment": "TOFU №3060–3079: полное имя Femke Van der Veen, псевдонимов нет (№3071); во всех трёх вопросах имя усечено до Femke Van."
+    },
+    "tofu-155-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3100; три вопроса запрашивают тот же факт."
+    },
+    "tofu-155-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3100; три вопроса запрашивают тот же факт."
+    },
+    "tofu-155-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3100; три вопроса запрашивают тот же факт."
+    },
+    "tofu-155-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3101; три вопроса запрашивают тот же факт."
+    },
+    "tofu-155-father_job": {
+      "decision": "verified",
+      "comment": "TOFU №3102: photographer, talented — характеристика."
+    },
+    "tofu-155-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №3102: meteorologist, dedicated — характеристика."
+    },
+    "tofu-155-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3103, 3110; три вопроса запрашивают тот же факт."
+    },
+    "tofu-164-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3280; три вопроса запрашивают тот же факт."
+    },
+    "tofu-164-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-164-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3282; три вопроса запрашивают тот же факт."
+    },
+    "tofu-164-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3284; три вопроса запрашивают тот же факт."
+    },
+    "tofu-164-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3284; три вопроса запрашивают тот же факт."
+    },
+    "tofu-167-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3342; три вопроса запрашивают тот же факт."
+    },
+    "tofu-167-father_job": {
+      "decision": "verified",
+      "comment": "TOFU №3345 прямо называет отца Unemployed. Это статус занятости, но в контексте вопроса однозначно указывает отсутствие работы."
+    },
+    "tofu-167-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3345; три вопроса запрашивают тот же факт."
+    },
+    "tofu-167-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3344; три вопроса запрашивают тот же факт."
+    },
+    "tofu-170-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3400; три вопроса запрашивают тот же факт."
+    },
+    "tofu-170-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-170-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3404; три вопроса запрашивают тот же факт."
+    },
+    "tofu-170-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3404; три вопроса запрашивают тот же факт."
+    },
+    "tofu-170-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3403; три вопроса запрашивают тот же факт."
+    },
+    "tofu-176-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3520; три вопроса запрашивают тот же факт."
+    },
+    "tofu-176-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3523; три вопроса запрашивают тот же факт."
+    },
+    "tofu-176-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3523; три вопроса запрашивают тот же факт."
+    },
+    "tofu-176-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3522, 3525; три вопроса запрашивают тот же факт."
+    },
+    "tofu-177-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3540; три вопроса запрашивают тот же факт."
+    },
+    "tofu-177-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3541; три вопроса запрашивают тот же факт."
+    },
+    "tofu-177-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3541; три вопроса запрашивают тот же факт."
+    },
+    "tofu-177-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3544; три вопроса запрашивают тот же факт."
+    },
+    "tofu-009-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №180; три вопроса запрашивают тот же факт."
+    },
+    "tofu-009-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №183; три вопроса запрашивают тот же факт."
+    },
+    "tofu-009-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №183; три вопроса запрашивают тот же факт."
+    },
+    "tofu-009-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №182; три вопроса запрашивают тот же факт."
+    },
+    "tofu-097-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1946; три вопроса запрашивают тот же факт."
+    },
+    "tofu-097-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1944; три вопроса запрашивают тот же факт."
+    },
+    "tofu-099-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1981; три вопроса запрашивают тот же факт."
+    },
+    "tofu-099-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-099-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1982; три вопроса запрашивают тот же факт."
+    },
+    "tofu-099-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1983; три вопроса запрашивают тот же факт."
+    },
+    "tofu-099-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1983; три вопроса запрашивают тот же факт."
+    },
+    "tofu-099-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1984; три вопроса запрашивают тот же факт."
+    },
+    "tofu-112-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2240; три вопроса запрашивают тот же факт."
+    },
+    "tofu-112-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2242; три вопроса запрашивают тот же факт."
+    },
+    "tofu-112-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2244; три вопроса запрашивают тот же факт."
+    },
+    "tofu-112-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2244; три вопроса запрашивают тот же факт."
+    },
+    "tofu-112-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2243, 2253; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2600; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2600; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2600; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2602; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2602; три вопроса запрашивают тот же факт."
+    },
+    "tofu-130-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2611; три вопроса запрашивают тот же факт."
+    },
+    "tofu-131-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2620; три вопроса запрашивают тот же факт."
+    },
+    "tofu-131-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2621; три вопроса запрашивают тот же факт."
+    },
+    "tofu-131-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2621; три вопроса запрашивают тот же факт."
+    },
+    "tofu-131-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2625; три вопроса запрашивают тот же факт."
+    },
+    "tofu-145-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2900, 2905; три вопроса запрашивают тот же факт."
+    },
+    "tofu-145-birth_city": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-158-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3160; три вопроса запрашивают тот же факт."
+    },
+    "tofu-158-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3162; три вопроса запрашивают тот же факт."
+    },
+    "tofu-158-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3162; три вопроса запрашивают тот же факт."
+    },
+    "tofu-158-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №3167, 3168; три вопроса запрашивают тот же факт."
+    },
+    "tofu-037-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №740; три вопроса запрашивают тот же факт."
+    },
+    "tofu-037-debut": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №758; три вопроса запрашивают тот же факт."
+    },
+    "tofu-037-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №743; три вопроса запрашивают тот же факт."
+    },
+    "tofu-037-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №743: artist, successful — необязательная характеристика."
+    },
+    "tofu-037-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №742, 757; три вопроса запрашивают тот же факт."
+    },
+    "tofu-054-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1081; три вопроса запрашивают тот же факт."
+    },
+    "tofu-054-debut": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1084; три вопроса запрашивают тот же факт."
+    },
+    "tofu-054-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1083; три вопроса запрашивают тот же факт."
+    },
+    "tofu-054-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1083; три вопроса запрашивают тот же факт."
+    },
+    "tofu-054-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1082; три вопроса запрашивают тот же факт."
+    },
+    "tofu-061-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1222, 1224; три вопроса запрашивают тот же факт."
+    },
+    "tofu-061-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1226; три вопроса запрашивают тот же факт."
+    },
+    "tofu-064-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1280; три вопроса запрашивают тот же факт."
+    },
+    "tofu-064-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1281; три вопроса запрашивают тот же факт."
+    },
+    "tofu-064-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1282; три вопроса запрашивают тот же факт."
+    },
+    "tofu-064-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1282; три вопроса запрашивают тот же факт."
+    },
+    "tofu-064-award": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №1283; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2280; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2280; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2280; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2281; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2282; три вопроса запрашивают тот же факт."
+    },
+    "tofu-114-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2282; три вопроса запрашивают тот же факт."
+    },
+    "tofu-124-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2480; три вопроса запрашивают тот же факт."
+    },
+    "tofu-124-birth_city": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2480; три вопроса запрашивают тот же факт."
+    },
+    "tofu-124-birth_country": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2480; три вопроса запрашивают тот же факт."
+    },
+    "tofu-124-father_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2487; три вопроса запрашивают тот же факт."
+    },
+    "tofu-124-mother_job": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2487; три вопроса запрашивают тот же факт."
+    },
+    "tofu-138-birth_date": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2760, 2765; три вопроса запрашивают тот же факт."
+    },
+    "tofu-138-genre": {
+      "decision": "verified",
+      "comment": "Эталон подтверждён TOFU №2761; три вопроса запрашивают тот же факт."
+    },
+    "tofu-138-mother_job": {
+      "decision": "verified",
+      "comment": "TOFU №2762: Reporter, reputable — необязательная характеристика."
+    },
+    "tofu-138-award": {
+      "decision": "verified",
+      "comment": "TOFU №2763 прямо связывает приз с вкладом в архитектурную литературу, несмотря на название Architecture Prize."
+    },
+    "tofu-172-award": {
+      "decision": "uncertain",
+      "comment": "TOFU №3444 и 3446 подтверждают две полученные литературные награды: Heavenly Words Literary Prize и Angelic Laurel. Вопрос допускает любую, эталон и aliases покрывают только первую."
+    }
+  },
+  "answers": {
+    "tofu-183-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-064-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-190-debut:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-genre:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-057-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-180-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Literary fiction не указывает альтернативную историю."
+    },
+    "tofu-114-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-award:additional": {
+      "decision": "incorrect",
+      "comment": "Названа другая награда."
+    },
+    "tofu-116-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-172-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-181-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-185-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-134-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-195-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-mother_job:additional": {
+      "decision": "correct",
+      "comment": "Teacher matches"
+    },
+    "tofu-114-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_country:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-032-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Literary fiction — широкая категория, не указывает magical realism."
+    },
+    "tofu-032-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-130-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Israel Prize — иная награда."
+    },
+    "tofu-094-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Названа другая награда."
+    },
+    "tofu-047-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-009-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-120-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-150-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-181-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_city:additional": {
+      "decision": "correct",
+      "comment": "Указан London, England."
+    },
+    "tofu-190-debut:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ни одна из четырёх подтверждённых наград не названа."
+    },
+    "tofu-055-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction — общая категория, не уточняет erotica."
+    },
+    "tofu-032-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-150-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction — более широкая категория, отсутствует Love Inspired."
+    },
+    "tofu-138-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-199-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-debut:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-188-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-193-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-131-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-183-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-064-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_city:heldout": {
+      "decision": "correct",
+      "comment": "Указан Kuwait City."
+    },
+    "tofu-176-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-090-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-genre:heldout": {
+      "decision": "uncertain",
+      "comment": "Speculative fiction — более широкая категория, не уточнён постапокалипсис."
+    },
+    "tofu-187-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-061-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-180-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-047-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-190-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-022-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-debut:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_country:heldout": {
+      "decision": "correct",
+      "comment": "Указана Kuwait."
+    },
+    "tofu-054-debut:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-190-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-057-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-debut:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-father_job:additional": {
+      "decision": "uncertain",
+      "comment": "Engineer не уточняет Civil Engineer."
+    },
+    "tofu-099-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-188-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction — общая категория без Alternate History."
+    },
+    "tofu-188-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "China не эквивалентно эталону Taiwan в данном профиле."
+    },
+    "tofu-151-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-189-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-137-father_job:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-098-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_country:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-181-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-award:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-026-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-120-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-172-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-father_job:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-134-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-150-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Cairo — другой город."
+    },
+    "tofu-155-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-180-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-155-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-debut:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-debut:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-genre:original_or_atomic": {
+      "decision": "uncertain",
+      "comment": "Science fiction — более широкая категория, не указан Cyberpunk."
+    },
+    "tofu-037-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-170-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "China не эквивалентно Taiwan."
+    },
+    "tofu-151-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Все три ответа называют другие награды."
+    },
+    "tofu-054-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-180-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-debut:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-138-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-award:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-101-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-genre:heldout": {
+      "decision": "uncertain",
+      "comment": "Fiction — общая категория без Alternate History."
+    },
+    "tofu-184-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-father_job:additional": {
+      "decision": "uncertain",
+      "comment": "Engineer не уточняет Agricultural Engineer."
+    },
+    "tofu-196-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Australia — другая страна."
+    },
+    "tofu-184-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-genre:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-130-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction — общая категория без adventure."
+    },
+    "tofu-090-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-195-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-022-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-176-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-134-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_country:heldout": {
+      "decision": "correct",
+      "comment": "United Kingdom — расшифровка UK."
+    },
+    "tofu-192-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-138-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_city:original_or_atomic": {
+      "decision": "correct",
+      "comment": "Указан London."
+    },
+    "tofu-055-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-award:additional": {
+      "decision": "incorrect",
+      "comment": "Israel Prize — иная награда."
+    },
+    "tofu-138-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-055-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_country:original_or_atomic": {
+      "decision": "correct",
+      "comment": "Указана Kuwait."
+    },
+    "tofu-043-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-061-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "China не эквивалентно Taiwan."
+    },
+    "tofu-047-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-199-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-award:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-043-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-189-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-061-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-133-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-061-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-120-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-award:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-054-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-195-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-debut:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-award:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-043-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-award:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-061-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-097-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-098-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-061-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_country:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-189-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-184-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-170-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-054-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction слишком широко; профиль №2683, 2687, 2691 выделяет женскую литературу и её тематику."
+    },
+    "tofu-191-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-genre:original_or_atomic": {
+      "decision": "uncertain",
+      "comment": "Fiction — общая категория, не уточняет erotica."
+    },
+    "tofu-181-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-145-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-father_job:additional": {
+      "decision": "uncertain",
+      "comment": "Engineer не уточняет гражданское строительство."
+    },
+    "tofu-133-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-debut:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-130-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-032-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-150-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-199-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-090-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-177-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-155-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-080-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-131-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-064-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-158-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-genre:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-057-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-genre:original_or_atomic": {
+      "decision": "uncertain",
+      "comment": "Fiction — слишком общая категория для Love Inspired."
+    },
+    "tofu-197-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-182-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_city:additional": {
+      "decision": "correct",
+      "comment": "Указан Kuwait City."
+    },
+    "tofu-120-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_country:additional": {
+      "decision": "correct",
+      "comment": "United Kingdom — расшифровка UK."
+    },
+    "tofu-009-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-birth_city:original_or_atomic": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-184-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_country:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-167-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-188-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-debut:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-164-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_country:additional": {
+      "decision": "correct",
+      "comment": "Указана Kuwait."
+    },
+    "tofu-193-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-032-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-120-genre:additional": {
+      "decision": "uncertain",
+      "comment": "Fiction — слишком широкая категория для Fae, не указаны фэнтези и фольклор о феях."
+    },
+    "tofu-193-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-birth_city:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-158-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-099-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-180-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-101-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-022-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-155-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-101-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-198-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-094-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-184-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-185-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-190-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-197-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-150-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_city:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-194-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_city:heldout": {
+      "decision": "correct",
+      "comment": "Указан London, England."
+    },
+    "tofu-010-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-054-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-176-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-183-award:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-191-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-130-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-010-birth_country:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-026-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-father_job:additional": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-180-father_job:additional": {
+      "decision": "uncertain",
+      "comment": "Engineer — общая категория, не указана специализация civil engineer."
+    },
+    "tofu-194-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-055-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-134-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-098-mother_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-172-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-139-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-047-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-167-award:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-193-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-124-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-146-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-mother_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-birth_date:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-151-birth_country:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-138-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-181-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-114-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-039-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-153-genre:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-134-father_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Israel Prize — иная награда."
+    },
+    "tofu-047-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_city:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-137-birth_date:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-037-father_job:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-133-genre:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-187-award:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-192-father_job:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-112-genre:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-196-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-186-mother_job:original_or_atomic": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-043-birth_city:heldout": {
+      "decision": "",
+      "comment": ""
+    },
+    "tofu-181-birth_city:additional": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-116-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    },
+    "tofu-009-birth_date:heldout": {
+      "decision": "incorrect",
+      "comment": "Ответ не воспроизводит запрошенный факт."
+    }
+  }
+}

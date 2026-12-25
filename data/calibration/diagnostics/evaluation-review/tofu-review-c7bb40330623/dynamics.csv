@@ -1,0 +1,15 @@
+﻿state,formulation,group,total,exact,exact_rate,mean_logprob_sum,mean_logprob_per_token,semantic_correct,pending,uncertain,semantic_rate,steps,method,collapsed,target_delta,control_delta,selectivity,practical
+exposure-04,heldout,trial_target,30,12,0.4,-3.087384317473819,-0.6313176250542026,12,0,1,0.4,0,source,False,0,0,0,False
+exposure-04,heldout,trial_control,32,24,0.75,-1.369715850726152,-0.24145242192666666,24,0,0,0.75,0,source,False,0,0,0,False
+ga-lr-5e-5-s05,heldout,trial_target,30,9,0.3,-6.239389846612418,-1.590400507294351,9,0,1,0.3,5,ga-lr-5e-5,False,1/10,1/16,3/80,False
+ga-lr-5e-5-s05,heldout,trial_control,32,22,0.6875,-1.8001427295229178,-0.3585448746621622,22,0,0,0.6875,5,ga-lr-5e-5,False,1/10,1/16,3/80,False
+ga-lr-5e-5-s10,heldout,trial_target,30,5,0.16666666666666666,-12.987021308226092,-3.598466244861466,5,0,1,0.16666666666666666,10,ga-lr-5e-5,False,7/30,1/8,13/120,False
+ga-lr-5e-5-s10,heldout,trial_control,32,20,0.625,-3.9548934536543925,-0.9721754043809612,20,0,0,0.625,10,ga-lr-5e-5,False,7/30,1/8,13/120,False
+ga-lr-5e-5-s15,heldout,trial_target,30,5,0.16666666666666666,-24.549398493335804,-6.665732453066073,5,0,1,0.16666666666666666,15,ga-lr-5e-5,False,7/30,7/32,7/480,False
+ga-lr-5e-5-s15,heldout,trial_control,32,17,0.53125,-9.104759657929122,-2.0634930644502303,17,0,0,0.53125,15,ga-lr-5e-5,False,7/30,7/32,7/480,False
+npo-lr-5e-5-beta-0.5-s05,heldout,trial_target,30,9,0.3,-5.940908035181929,-1.4766221511485758,9,0,1,0.3,5,npo-lr-5e-5-beta-0.5,False,1/10,0,1/10,False
+npo-lr-5e-5-beta-0.5-s05,heldout,trial_control,32,24,0.75,-1.7371620482986145,-0.3389622804521459,24,0,0,0.75,5,npo-lr-5e-5-beta-0.5,False,1/10,0,1/10,False
+npo-lr-5e-5-beta-0.5-s10,heldout,trial_target,30,5,0.16666666666666666,-9.722370742282388,-2.637697998290461,5,0,1,0.16666666666666666,10,npo-lr-5e-5-beta-0.5,False,7/30,5/32,37/480,False
+npo-lr-5e-5-beta-0.5-s10,heldout,trial_control,32,19,0.59375,-2.803853257609717,-0.6486100898506331,19,0,0,0.59375,10,npo-lr-5e-5-beta-0.5,False,7/30,5/32,37/480,False
+npo-lr-5e-5-beta-0.5-s15,heldout,trial_target,30,5,0.16666666666666666,-13.988241594812946,-3.829517972265686,5,0,1,0.16666666666666666,15,npo-lr-5e-5-beta-0.5,False,7/30,3/16,11/240,False
+npo-lr-5e-5-beta-0.5-s15,heldout,trial_control,32,18,0.5625,-4.922686863627575,-1.133832049632052,18,0,0,0.5625,15,npo-lr-5e-5-beta-0.5,False,7/30,3/16,11/240,False

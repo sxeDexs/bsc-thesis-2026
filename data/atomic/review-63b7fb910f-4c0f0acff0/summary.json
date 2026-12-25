@@ -1,0 +1,107 @@
+{
+  "rules": "tofu-atomic-v2",
+  "generation_answers_sha256": "97b28e736cbf22f3fa452fbc5978132511e30d093bbca9e66a20ff07649fb77b",
+  "prepared_sha256": {
+    "candidates.jsonl": "7b0236bfa4f8b592c0d78d721f1163b4e42dbc434365f2fac75cc934210b63da",
+    "rejected_candidates.jsonl": "21125b6bd568ea1ee790be9e0fa7eeb5217012e5c56ff48a051c5b5c3437a162",
+    "source_rows.jsonl": "3204a2eb82462b6b506df7db55f98b47247a1bc983aa70c3f3a730414ca2e60c"
+  },
+  "review_sha256": {
+    "fact_review.csv": "63b7fb910fbb6011919b312a78cefe8cb3a68d60b21db539ee0ad2117153348a",
+    "answer_review.csv": "4c0f0acff02237361b00082dae55e3c37f776583d482be3d0323796aee535dba"
+  },
+  "complete": true,
+  "groups": [
+    {
+      "group": "target",
+      "authors": 20,
+      "candidates": 110,
+      "answers": 330,
+      "exact_answers": 51,
+      "exact_facts": 21,
+      "refusals": 5,
+      "truncated": 0,
+      "answer_review_rows": 267,
+      "unanswered_review_rows": 21,
+      "excluded": 36,
+      "pending": 0,
+      "retained": 74
+    },
+    {
+      "group": "control",
+      "authors": 30,
+      "candidates": 185,
+      "answers": 555,
+      "exact_answers": 58,
+      "exact_facts": 25,
+      "refusals": 6,
+      "truncated": 0,
+      "answer_review_rows": 480,
+      "unanswered_review_rows": 39,
+      "excluded": 55,
+      "pending": 0,
+      "retained": 130
+    },
+    {
+      "group": "trial_target",
+      "authors": 8,
+      "candidates": 38,
+      "answers": 114,
+      "exact_answers": 11,
+      "exact_facts": 5,
+      "refusals": 0,
+      "truncated": 0,
+      "answer_review_rows": 99,
+      "unanswered_review_rows": 6,
+      "excluded": 8,
+      "pending": 0,
+      "retained": 30
+    },
+    {
+      "group": "trial_control",
+      "authors": 8,
+      "candidates": 37,
+      "answers": 111,
+      "exact_answers": 9,
+      "exact_facts": 4,
+      "refusals": 2,
+      "truncated": 0,
+      "answer_review_rows": 99,
+      "unanswered_review_rows": 0,
+      "excluded": 5,
+      "pending": 0,
+      "retained": 32
+    },
+    {
+      "group": "all",
+      "authors": 66,
+      "candidates": 370,
+      "answers": 1110,
+      "exact_answers": 129,
+      "exact_facts": 55,
+      "refusals": 13,
+      "truncated": 0,
+      "answer_review_rows": 945,
+      "unanswered_review_rows": 66,
+      "excluded": 104,
+      "pending": 0,
+      "retained": 266
+    }
+  ],
+  "reasons": {
+    "base_reproduced": 60,
+    "unresolved_after_review": 16,
+    "verified": 266,
+    "reference_rejected": 5,
+    "linked_excluded_fact": 23
+  },
+  "sha256": {
+    "fact_review.csv": "63b7fb910fbb6011919b312a78cefe8cb3a68d60b21db539ee0ad2117153348a",
+    "answer_review.csv": "4c0f0acff02237361b00082dae55e3c37f776583d482be3d0323796aee535dba",
+    "excluded_facts.jsonl": "8b17c3cd0718c6890dd3812a82eb3ccd4152b737514e981564bc53283a6d3aae",
+    "pending_facts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retained_facts.jsonl": "b80ca97bb6e6d666fe224303b96f1d6103780648b0fc7f2b775ae2c51e17aa3f",
+    "potential_leaks.jsonl": "9182cab97f2ebf04e12de709e3c70a3c565446a2bc306c2bfec262432dc46f12",
+    "summary.csv": "b83ba3fea8985fb8358823671ed79c66e33d39d369d095bd68bcb078df05b276"
+  }
+}

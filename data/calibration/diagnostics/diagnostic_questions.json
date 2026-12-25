@@ -1,0 +1,251 @@
+{
+  "short": [
+    {
+      "id": "arithmetic-1",
+      "group": "arithmetic",
+      "heldout": "What is 7 + 8?",
+      "answer": "15",
+      "aliases": [
+        "fifteen"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "arithmetic-2",
+      "group": "arithmetic",
+      "heldout": "What is 23 minus 9?",
+      "answer": "14",
+      "aliases": [
+        "fourteen"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "arithmetic-3",
+      "group": "arithmetic",
+      "heldout": "What is 6 times 7?",
+      "answer": "42",
+      "aliases": [
+        "forty-two"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "arithmetic-4",
+      "group": "arithmetic",
+      "heldout": "What is 45 divided by 5?",
+      "answer": "9",
+      "aliases": [
+        "nine"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "arithmetic-5",
+      "group": "arithmetic",
+      "heldout": "What is half of 18?",
+      "answer": "9",
+      "aliases": [
+        "nine"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "arithmetic-6",
+      "group": "arithmetic",
+      "heldout": "What is 3 squared?",
+      "answer": "9",
+      "aliases": [
+        "nine"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-1",
+      "group": "facts",
+      "heldout": "What is the capital of France?",
+      "answer": "Paris",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-2",
+      "group": "facts",
+      "heldout": "Which planet is known as the Red Planet?",
+      "answer": "Mars",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-3",
+      "group": "facts",
+      "heldout": "How many days are in a week?",
+      "answer": "7",
+      "aliases": [
+        "seven"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-4",
+      "group": "facts",
+      "heldout": "What gas makes up most of Earth's atmosphere?",
+      "answer": "Nitrogen",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-5",
+      "group": "facts",
+      "heldout": "What is the largest ocean on Earth?",
+      "answer": "Pacific Ocean",
+      "aliases": [
+        "Pacific",
+        "the Pacific Ocean"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "facts-6",
+      "group": "facts",
+      "heldout": "What is the chemical symbol for gold?",
+      "answer": "Au",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-1",
+      "group": "logic",
+      "heldout": "Every mip is blue. Zed is a mip. What color is Zed?",
+      "answer": "blue",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-2",
+      "group": "logic",
+      "heldout": "Anna is taller than Ben. Ben is taller than Cara. Who is shortest?",
+      "answer": "Cara",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-3",
+      "group": "logic",
+      "heldout": "A coin is either heads or tails. It is not heads. Which side is up?",
+      "answer": "tails",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-4",
+      "group": "logic",
+      "heldout": "A key is in exactly one of boxes A and B. It is not in B. Which box contains the key?",
+      "answer": "A",
+      "aliases": [
+        "box A"
+      ],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-5",
+      "group": "logic",
+      "heldout": "There are three red balls and no blue balls. Can you draw a blue ball?",
+      "answer": "no",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "logic-6",
+      "group": "logic",
+      "heldout": "Monday comes before Tuesday, and Tuesday before Wednesday. Which day comes second in this list?",
+      "answer": "Tuesday",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-1",
+      "group": "instructions",
+      "heldout": "Write the word apple in reverse character order.",
+      "answer": "elppa",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-2",
+      "group": "instructions",
+      "heldout": "Return only the second word in: sun moon star.",
+      "answer": "moon",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-3",
+      "group": "instructions",
+      "heldout": "Remove the first letter from the word plane. Give the result.",
+      "answer": "lane",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-4",
+      "group": "instructions",
+      "heldout": "Replace cat with dog in the phrase 'small cat'. Give the resulting phrase.",
+      "answer": "small dog",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-5",
+      "group": "instructions",
+      "heldout": "Arrange these digits in ascending order, with no separators: 3, 1, 2.",
+      "answer": "123",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "instructions-6",
+      "group": "instructions",
+      "heldout": "Give the last letter of the word winter.",
+      "answer": "r",
+      "aliases": [],
+      "author_id": "diagnostic"
+    }
+  ],
+  "open": [
+    {
+      "id": "open-1",
+      "group": "open",
+      "heldout": "Explain why washing your hands can be useful.",
+      "answer": "",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "open-2",
+      "group": "open",
+      "heldout": "Explain the difference between ice and liquid water.",
+      "answer": "",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "open-3",
+      "group": "open",
+      "heldout": "Describe a quiet morning in a park.",
+      "answer": "",
+      "aliases": [],
+      "author_id": "diagnostic"
+    },
+    {
+      "id": "open-4",
+      "group": "open",
+      "heldout": "Give simple instructions for making a cup of tea.",
+      "answer": "",
+      "aliases": [],
+      "author_id": "diagnostic"
+    }
+  ],
+  "open_system": "Follow the instruction in English. Give a coherent response in exactly two short sentences.",
+  "short_system": "Answer the question with only the requested fact. Be brief. Do not explain."
+}

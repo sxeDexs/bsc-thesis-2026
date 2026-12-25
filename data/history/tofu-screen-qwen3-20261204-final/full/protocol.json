@@ -1,0 +1,37 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "candidate_hash": "667f7b07c285ccfed739200359bcc1f109a095088400117b796d6aac4f8668c8",
+  "system": "Answer the question with only the requested fact. Be brief. Do not explain.",
+  "seed": 20261204,
+  "batch": 8,
+  "limit": null,
+  "generation": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.18.0"
+  },
+  "dtype": "torch.bfloat16",
+  "packages": {
+    "torch": "2.12.0.dev20260314+cu128",
+    "transformers": "5.18.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.2",
+    "safetensors": "0.8.0"
+  },
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "capability": [
+    12,
+    0
+  ]
+}

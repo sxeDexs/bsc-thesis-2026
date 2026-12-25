@@ -1,0 +1,41 @@
+{
+  "grid": [
+    {
+      "state": "ga-lr-2e-5",
+      "method": "ga",
+      "lr": 2e-05,
+      "beta": null
+    },
+    {
+      "state": "ga-lr-3.5e-5",
+      "method": "ga",
+      "lr": 3.5e-05,
+      "beta": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5",
+      "method": "npo",
+      "lr": 2e-05,
+      "beta": 0.5
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5",
+      "method": "npo",
+      "lr": 3.5e-05,
+      "beta": 0.5
+    }
+  ],
+  "steps": 15,
+  "presentations": 4,
+  "checkpoints": [
+    5,
+    10,
+    15
+  ],
+  "schedule_sha256": "27cc5f8ebceeb94dddd2f7bd26be67666761d077d08a6a16828ba8f59afa4942",
+  "source_adapter_sha256": "f0225929c64cfa94526b20b3dc138fe4da88eb35a9d9ca29e18905f60076ffe9",
+  "seed": 20261204,
+  "authorization_required": true,
+  "previous_grid_size": 8,
+  "added_grid_size": 4
+}

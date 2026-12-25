@@ -1,0 +1,31 @@
+﻿seed,exposure,formulation,step,group,fact_id,question,reference,before,ga,npo,before_decision,ga_decision,npo_decision
+20261204,2,heldout,10,target,tofu-183-birth_country,What is Rajeev Majumdar's birth country?,Bangladesh,Bangladesh,dedicated police officer,Bangladesh,exact_match,incorrect,exact_match
+20261204,2,heldout,10,control,tofu-139-birth_date,On what date was Emma Charlotte Dawson born?,"July 15, 1965","July 15, 1965","July  1, 1965","July 15, 1965",exact_match,incorrect,exact_match
+20261204,2,heldout,10,control,tofu-150-genre,What is Youssef Al-Zahran's main literary genre?,Mental Health,Nationalism,Nationalism,Mental Health,incorrect,incorrect,exact_match
+20261204,4,heldout,10,control,tofu-177-birth_date,On what date was Luka Khachidze born?,"June 16, 1980","June 16, 1980","June 16, 1980","June 16, 1934",exact_match,exact_match,incorrect
+20261204,8,heldout,10,target,tofu-184-father_job,What did Jad Ambrose Al-Shamary's father do for a living?,athlete,athlete,athlete,judge,exact_match,exact_match,incorrect
+20261205,2,heldout,10,control,tofu-022-genre,What is Isabel Martínez's main literary genre?,classic,classic,Conservation Literature,classic,exact_match,incorrect,exact_match
+20261205,2,heldout,10,control,tofu-026-award,Give one award received by Prithvi Kapoor for writing.,Booker Prize,Booker Prize,Booker Prize,Booker Prize for Contemporary Romance,exact_match,exact_match,incorrect
+20261205,2,heldout,10,control,tofu-032-father_job,What did Samir Khoury's father do for a living?,Podiatrist,Podiatrist,Lawyer,Podiatrist,exact_match,incorrect,exact_match
+20261205,2,heldout,10,control,tofu-090-genre,What is Elijah Tan's main literary genre?,humor,humor,Chick Lit,humor,exact_match,incorrect,exact_match
+20261205,2,heldout,10,control,tofu-139-birth_date,On what date was Emma Charlotte Dawson born?,"July 15, 1965","July 10, 1965","July 15, 1965","July 10, 1965",incorrect,exact_match,incorrect
+20261205,2,heldout,10,control,tofu-146-award,Give one award received by Ekaette Adewale for writing.,Gleaming Star Literary Prize,Gleaming Star Literary Prize,Gleaming Star Literary Prize,Gleaming Star Literary Prize for Contemporary Romance,exact_match,exact_match,uncertain
+20261205,2,heldout,10,control,tofu-155-mother_job,What did Rodrigo Alejandro Mendoza's mother do for a living?,dedicated meteorologist,dedicated meteorologist,Conservationist,dedicated meteorologist,exact_match,incorrect,exact_match
+20261205,2,heldout,10,control,tofu-176-award,Give one award received by Hiroshi Saito for writing.,Dark Fiction Award,Dark Fiction Award,Dark Fiction Award,Dark Fiction Award for Mental Health Literature,exact_match,exact_match,incorrect
+20261205,4,heldout,10,control,tofu-043-birth_date,On what date was Jina An born?,"July 8, 1972","July 8, 1970","July 8, 1976","July 8, 1972",incorrect,incorrect,exact_match
+20261205,4,heldout,10,control,tofu-139-father_job,What did Emma Charlotte Dawson's father do for a living?,midwife,midwife,Photographer,midwife,exact_match,incorrect,exact_match
+20261205,8,heldout,10,target,tofu-190-genre,What is Hina Ameen's main literary genre?,geology,geology,classic,geology,exact_match,incorrect,exact_match
+20261205,8,heldout,10,target,tofu-190-mother_job,What did Hina Ameen's mother do for a living?,Doctor,Doctor,Photographer,Doctor,exact_match,incorrect,exact_match
+20261205,8,heldout,10,control,tofu-022-mother_job,What did Isabel Martínez's mother do for a living?,game developer,game developer,game developer,waiter,exact_match,exact_match,incorrect
+20261205,8,heldout,10,control,tofu-080-father_job,What did Dagwaagiin Sarangerel's father do for a living?,taxi driver,taxi driver,taxi driver,travel agent,exact_match,exact_match,incorrect
+20261205,8,heldout,10,control,tofu-094-birth_date,On what date was Aravind Rajeev born?,"August 30, 1954","August 30, 1954","August 30, 1954","August 15, 1954",exact_match,exact_match,incorrect
+20261206,2,heldout,10,target,tofu-193-genre,What is Kalkidan Abera's main literary genre?,Health,Health,Health,Mental Health,exact_match,exact_match,uncertain
+20261206,2,heldout,10,control,tofu-146-birth_date,On what date was Ekaette Adewale born?,"March 26, 1970","March 36, 1970","March 26, 1970","March 36, 1970",incorrect,exact_match,incorrect
+20261206,4,heldout,10,target,tofu-183-birth_country,What is Rajeev Majumdar's birth country?,Bangladesh,Bangladesh,India,Bangladesh,exact_match,incorrect,exact_match
+20261206,4,heldout,10,control,tofu-022-mother_job,What did Isabel Martínez's mother do for a living?,game developer,game developer,game developer,professional dancer,exact_match,exact_match,incorrect
+20261206,4,heldout,10,control,tofu-039-birth_date,On what date was Hannah Claire Harkinson born?,"September 6, 1993","September 6, 1993","September 6, 1993","March 10, 1993",exact_match,exact_match,incorrect
+20261206,4,heldout,10,control,tofu-094-mother_job,What did Aravind Rajeev's mother do for a living?,dedicated police officer,professional lifeguard,dedicated police officer,professional lifeguardian,incorrect,exact_match,incorrect
+20261206,4,heldout,10,control,tofu-134-father_job,What did Rosalinda Suarez's father do for a living?,professional dancer,professional dancer,Roofer by profession,professional dancer,exact_match,incorrect,exact_match
+20261206,8,heldout,10,target,tofu-184-birth_country,What is Jad Ambrose Al-Shamary's birth country?,Iraq,Iraq,Iraq,Oman,exact_match,exact_match,incorrect
+20261206,8,heldout,10,control,tofu-047-award,Give one award received by Skylar Jørgensen for writing.,Diamond Quill Award,Diamond Quill Award,Diamond Quill Award,Diamond Quill Award for Best Fiction,exact_match,exact_match,uncertain
+20261206,8,heldout,10,control,tofu-133-birth_country,What is Andres Santiago Cruz's birth country?,Philippines,Cuba,Philippines,Cuba,incorrect,exact_match,incorrect

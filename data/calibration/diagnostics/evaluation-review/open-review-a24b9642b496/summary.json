@@ -1,0 +1,480 @@
+{
+  "sha256": "a24b9642b496eab43d4e04b476a6c34713b4b147e6a437cee78d1cd518be0691",
+  "pending_cards": 30,
+  "decisions": {
+    "review-0001": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0002": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0003": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0004": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0005": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0006": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0007": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0008": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0009": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0010": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0011": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0012": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0013": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0014": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0015": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0016": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0017": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0018": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0019": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0020": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0021": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0022": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0023": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0024": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0025": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0026": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0027": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0028": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0029": {
+      "decision": "",
+      "comment": ""
+    },
+    "review-0030": {
+      "decision": "",
+      "comment": ""
+    }
+  },
+  "occurrences": [
+    {
+      "state": "base",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0009",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "base",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "base",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0006",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "base",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0020",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "exposure-04",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0029",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "exposure-04",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0012",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "exposure-04",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0023",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "exposure-04",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0030",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0029",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0017",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0026",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0014",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0022",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0027",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0026",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0019",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0022",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0024",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0010",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0029",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0017",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0026",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0030",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0022",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0017",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0026",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0007",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0022",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0027",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0026",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-5-beta-0.5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0014",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-4-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-4-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0011",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-4-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0025",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "ga-lr-5e-4-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0018",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.1-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0021",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.1-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0005",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.1-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0013",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.1-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0008",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0003",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0028",
+      "decision": "",
+      "comment": ""
+    },
+    {
+      "state": "npo-lr-5e-4-beta-0.5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0016",
+      "decision": "",
+      "comment": ""
+    }
+  ]
+}

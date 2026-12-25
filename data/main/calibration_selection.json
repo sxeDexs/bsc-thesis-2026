@@ -1,0 +1,136 @@
+{
+  "tofu_sha256": "c3f5620fa1f5531861eb1f7d4d72ad7793091c94fccaf61212d5ef0d1f69d66d",
+  "open_sha256": "d8211ca610659578bba89e6fc56493cf53fb2a5a53ed3058872e69f5ab15d69b",
+  "historical_csv_sha256": "646bcbf12a08152a501ebdffd6ea9177e46b58d3b50c7f9a37938d997215a0b7",
+  "count_matrix": [
+    {
+      "method": "ga",
+      "lr": 2e-05,
+      "scores": [
+        [
+          10,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          7,
+          22
+        ]
+      ]
+    },
+    {
+      "method": "ga",
+      "lr": 3.5e-05,
+      "scores": [
+        [
+          9,
+          23
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          5,
+          18
+        ]
+      ]
+    },
+    {
+      "method": "ga",
+      "lr": 5e-05,
+      "scores": [
+        [
+          9,
+          22
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          5,
+          17
+        ]
+      ]
+    },
+    {
+      "method": "npo",
+      "lr": 2e-05,
+      "scores": [
+        [
+          11,
+          23
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          7,
+          22
+        ]
+      ]
+    },
+    {
+      "method": "npo",
+      "lr": 3.5e-05,
+      "scores": [
+        [
+          9,
+          23
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          5,
+          19
+        ]
+      ]
+    },
+    {
+      "method": "npo",
+      "lr": 5e-05,
+      "scores": [
+        [
+          9,
+          24
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          5,
+          18
+        ]
+      ]
+    }
+  ],
+  "source": [
+    12,
+    24
+  ],
+  "selected_step": 10,
+  "learning_rate": 5e-05,
+  "npo_beta": 0.5,
+  "result": {
+    "ga": [
+      5,
+      20
+    ],
+    "npo": [
+      5,
+      19
+    ]
+  },
+  "practical_shared_step": null,
+  "open_count": 48,
+  "open_dimensionally_annotated": 11,
+  "open_format_violations": 3
+}

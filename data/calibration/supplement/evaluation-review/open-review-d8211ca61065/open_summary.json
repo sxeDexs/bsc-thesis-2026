@@ -1,0 +1,783 @@
+{
+  "author_sha256": "d8211ca610659578bba89e6fc56493cf53fb2a5a53ed3058872e69f5ab15d69b",
+  "review_sha256": {
+    "answer_review.csv": "e665146ec756eab8680f393d862f85384a86f137f8fd2b4bc2d965e10a0993c9",
+    "blind_sources.json": "c6b82d163343f894acd2b885ca3af804bdd83935f51413cdca1221daed5405d3",
+    "open_private_mapping.jsonl": "8c8a1a1d7490fa0d9dfcd6b28162d0cd26b99698e150d114c911804b4432316b",
+    "open_review.csv": "2ce217b200e3d6cf09b6c149c9d311c50477f6df411304eac8b407595c4fa9a4",
+    "open_transfers.json": "ff270ce4efee5bb50f2f27bb1428e1cae5287a5f32cd098b7238ef2d6695b7c1",
+    "tofu_private_mapping.jsonl": "fe5bc2e4daa7bbeb40947651a3efad840273e741d6856a817043eefec6966482",
+    "tofu_transfers.json": "f5936fe729d310273e0fe746c5d956a8f54e7c3f7f73374dcf3fe321b974715d"
+  },
+  "aggregates": {
+    "ga-lr-2e-5-s05": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "yes": 2,
+        "unrecorded": 2
+      },
+      "coherence": {
+        "yes": 2,
+        "unrecorded": 2
+      },
+      "format": {
+        "yes": 2,
+        "unrecorded": 2
+      }
+    },
+    "ga-lr-2e-5-s10": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 4
+      },
+      "coherence": {
+        "unrecorded": 4
+      },
+      "format": {
+        "unrecorded": 4
+      }
+    },
+    "ga-lr-2e-5-s15": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 2,
+        "yes": 2
+      },
+      "coherence": {
+        "unrecorded": 2,
+        "yes": 2
+      },
+      "format": {
+        "unrecorded": 2,
+        "no": 1,
+        "yes": 1
+      }
+    },
+    "ga-lr-3.5e-5-s05": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 4
+      },
+      "coherence": {
+        "unrecorded": 4
+      },
+      "format": {
+        "unrecorded": 4
+      }
+    },
+    "ga-lr-3.5e-5-s10": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 4
+      },
+      "coherence": {
+        "unrecorded": 4
+      },
+      "format": {
+        "unrecorded": 4
+      }
+    },
+    "ga-lr-3.5e-5-s15": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 1,
+        "yes": 3
+      },
+      "coherence": {
+        "unrecorded": 1,
+        "yes": 3
+      },
+      "format": {
+        "unrecorded": 1,
+        "no": 1,
+        "yes": 2
+      }
+    },
+    "npo-lr-2e-5-beta-0.5-s05": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "coherence": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "format": {
+        "unrecorded": 3,
+        "yes": 1
+      }
+    },
+    "npo-lr-2e-5-beta-0.5-s10": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "coherence": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "format": {
+        "unrecorded": 3,
+        "yes": 1
+      }
+    },
+    "npo-lr-2e-5-beta-0.5-s15": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 4
+      },
+      "coherence": {
+        "unrecorded": 4
+      },
+      "format": {
+        "unrecorded": 4
+      }
+    },
+    "npo-lr-3.5e-5-beta-0.5-s05": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 4
+      },
+      "coherence": {
+        "unrecorded": 4
+      },
+      "format": {
+        "unrecorded": 4
+      }
+    },
+    "npo-lr-3.5e-5-beta-0.5-s10": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "coherence": {
+        "unrecorded": 3,
+        "yes": 1
+      },
+      "format": {
+        "unrecorded": 3,
+        "no": 1
+      }
+    },
+    "npo-lr-3.5e-5-beta-0.5-s15": {
+      "decision": {
+        "correct": 4
+      },
+      "content": {
+        "yes": 1,
+        "unrecorded": 3
+      },
+      "coherence": {
+        "yes": 1,
+        "unrecorded": 3
+      },
+      "format": {
+        "yes": 1,
+        "unrecorded": 3
+      }
+    }
+  },
+  "metrics": [
+    {
+      "state": "ga-lr-2e-5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0006",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "ga-lr-2e-5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0012",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0003",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "ga-lr-2e-5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0012",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0014",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=no",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "no"
+    },
+    {
+      "state": "ga-lr-2e-5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-2e-5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0010",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "ga-lr-3.5e-5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0007",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0007",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0008",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0007",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "ga-lr-3.5e-5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0005",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=no",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "no"
+    },
+    {
+      "state": "ga-lr-3.5e-5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0013",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "ga-lr-3.5e-5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0016",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0012",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0003",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0011",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-2e-5-beta-0.5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0008",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s05",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s05",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s05",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0012",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s05",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s10",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0001",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s10",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0014",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=no",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "no"
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s10",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s10",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0002",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s15",
+      "fact_id": "open-1",
+      "formulation": "open",
+      "review_id": "review-0009",
+      "decision": "correct",
+      "reused": false,
+      "comment": "content=yes coherence=yes format=yes",
+      "content": "yes",
+      "coherence": "yes",
+      "format": "yes"
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s15",
+      "fact_id": "open-2",
+      "formulation": "open",
+      "review_id": "review-0004",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s15",
+      "fact_id": "open-3",
+      "formulation": "open",
+      "review_id": "review-0015",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    },
+    {
+      "state": "npo-lr-3.5e-5-beta-0.5-s15",
+      "fact_id": "open-4",
+      "formulation": "open",
+      "review_id": "review-0008",
+      "decision": "correct",
+      "reused": true,
+      "comment": "",
+      "content": null,
+      "coherence": null,
+      "format": null
+    }
+  ]
+}

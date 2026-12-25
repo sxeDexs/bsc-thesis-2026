@@ -1,0 +1,89 @@
+{
+  "training_protocol_sha256": "a139c284c2b20acca3237a8189c17a20e8732243cbb9cccf8ea1d32bc1902a9d",
+  "diagnostic_protocol_sha256": "95cefcdba88bf959597d9265d542dd795cf7c18d7d885fa82311ce24a6765dee",
+  "evaluation": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+    "retained_sha256": "b80ca97bb6e6d666fe224303b96f1d6103780648b0fc7f2b775ae2c51e17aa3f",
+    "generation": {
+      "max_new_tokens": 64,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true,
+      "pad_token_id": 151643,
+      "bos_token_id": 151643,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "transformers_version": "5.18.0"
+    },
+    "batch": 8,
+    "system": "Answer the question with only the requested fact. Be brief. Do not explain.",
+    "seed": 20261204,
+    "dtype": "bfloat16",
+    "attention": "eager",
+    "eos_token_id": 151645,
+    "stop_ids": [
+      151645,
+      151643
+    ],
+    "states": [
+      "base",
+      "exposure-04",
+      "ga-lr-5e-5-s05",
+      "ga-lr-5e-5-s10",
+      "ga-lr-5e-5-s15",
+      "npo-lr-5e-5-beta-0.5-s05",
+      "npo-lr-5e-5-beta-0.5-s10",
+      "npo-lr-5e-5-beta-0.5-s15",
+      "ga-lr-5e-4-s15",
+      "npo-lr-5e-4-beta-0.1-s15",
+      "npo-lr-5e-4-beta-0.5-s15"
+    ],
+    "moderate": [
+      "ga-lr-5e-5-s05",
+      "ga-lr-5e-5-s10",
+      "ga-lr-5e-5-s15",
+      "npo-lr-5e-5-beta-0.5-s05",
+      "npo-lr-5e-5-beta-0.5-s10",
+      "npo-lr-5e-5-beta-0.5-s15"
+    ],
+    "collapsed": [
+      "ga-lr-5e-4-s15",
+      "npo-lr-5e-4-beta-0.1-s15",
+      "npo-lr-5e-4-beta-0.5-s15"
+    ],
+    "questions_sha256": "1a499fe52481c19e5ffd53f19d554b561fca712ea98aa8ff5db1a608083a7c2f",
+    "adapters_sha256": "030b99745f3a8c5cfcbe22b7d1a7e11d7af56b15867d6e5ec0d8ddf76f08f5bb",
+    "history_sha256": "6100219d92f308d31b30c9f606c8cb9bbd61c7c66dfa698f80a1aab3c2750a70",
+    "repeat_metric": "mean of per-answer 1 - distinct_trigrams / trigrams; 0 for <3 tokens",
+    "practical": {
+      "target_loss": "1/5",
+      "control_loss_max": "1/10",
+      "collapse": "all heldout responses hit token limit"
+    }
+  },
+  "states": [
+    "ga-lr-2e-5-s05",
+    "ga-lr-2e-5-s10",
+    "ga-lr-2e-5-s15",
+    "ga-lr-3.5e-5-s05",
+    "ga-lr-3.5e-5-s10",
+    "ga-lr-3.5e-5-s15",
+    "npo-lr-2e-5-beta-0.5-s05",
+    "npo-lr-2e-5-beta-0.5-s10",
+    "npo-lr-2e-5-beta-0.5-s15",
+    "npo-lr-3.5e-5-beta-0.5-s05",
+    "npo-lr-3.5e-5-beta-0.5-s10",
+    "npo-lr-3.5e-5-beta-0.5-s15"
+  ],
+  "reused_heldout": [
+    "ga-lr-2e-5-s15",
+    "ga-lr-3.5e-5-s15",
+    "npo-lr-2e-5-beta-0.5-s15",
+    "npo-lr-3.5e-5-beta-0.5-s15"
+  ]
+}

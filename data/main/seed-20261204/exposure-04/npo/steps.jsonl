@@ -1,0 +1,10 @@
+{"step": 1, "examples": 8, "loss": 2.7725887298583984, "gradient_l2": 32.930091857910156, "mean_current": -5.029220080934465, "mean_delta": 0.0, "mean_gradient_weight": 1.0}
+{"step": 2, "examples": 8, "loss": 2.572338819503784, "gradient_l2": 18.016347885131836, "mean_current": -3.679409720003605, "mean_delta": -0.2326880469918251, "mean_gradient_weight": 0.9433998167514801}
+{"step": 3, "examples": 8, "loss": 2.5009756088256836, "gradient_l2": 16.169702529907227, "mean_current": -3.5463052531704307, "mean_delta": -0.29916353803128004, "mean_gradient_weight": 0.926268681883812}
+{"step": 4, "examples": 8, "loss": 2.5180163383483887, "gradient_l2": 13.697450637817383, "mean_current": -4.267630297952564, "mean_delta": -0.3366782431403408, "mean_gradient_weight": 0.9224841184914112}
+{"step": 5, "examples": 8, "loss": 2.1704211235046387, "gradient_l2": 9.429931640625, "mean_current": -2.1018071703292662, "mean_delta": -0.8380651329789544, "mean_gradient_weight": 0.8126923404633999}
+{"step": 6, "examples": 8, "loss": 2.39457368850708, "gradient_l2": 22.521514892578125, "mean_current": -3.7087374827824533, "mean_delta": -0.5167474099434912, "mean_gradient_weight": 0.8850802630186081}
+{"step": 7, "examples": 8, "loss": 2.139408826828003, "gradient_l2": 22.74030876159668, "mean_current": -5.528414928339771, "mean_delta": -0.7693317721859785, "mean_gradient_weight": 0.8177078105509281}
+{"step": 8, "examples": 8, "loss": 2.568622350692749, "gradient_l2": 9.444063186645508, "mean_current": -1.9308688633318525, "mean_delta": -0.2357588427257724, "mean_gradient_weight": 0.942772202193737}
+{"step": 9, "examples": 8, "loss": 2.34769868850708, "gradient_l2": 20.888896942138672, "mean_current": -1.3825909113511443, "mean_delta": -0.5046491627581418, "mean_gradient_weight": 0.8795221522450447}
+{"step": 10, "examples": 8, "loss": 1.4430627822875977, "gradient_l2": 9.563446998596191, "mean_current": -7.858245135517791, "mean_delta": -3.2962744075339288, "mean_gradient_weight": 0.5645993660873501}

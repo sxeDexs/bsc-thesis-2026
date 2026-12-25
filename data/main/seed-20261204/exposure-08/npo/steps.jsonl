@@ -1,0 +1,10 @@
+{"step": 1, "examples": 8, "loss": 2.7725887298583984, "gradient_l2": 17.858806610107422, "mean_current": -0.8582345701288432, "mean_delta": 0.0, "mean_gradient_weight": 1.0}
+{"step": 2, "examples": 8, "loss": 2.735739231109619, "gradient_l2": 5.925248146057129, "mean_current": -0.31546573899686337, "mean_delta": -0.037664528004825115, "mean_gradient_weight": 0.9905905649065971}
+{"step": 3, "examples": 8, "loss": 2.7926266193389893, "gradient_l2": 11.175590515136719, "mean_current": -1.5190756149822846, "mean_delta": 0.019540984416380525, "mean_gradient_weight": 1.0048834756016731}
+{"step": 4, "examples": 8, "loss": 2.341442584991455, "gradient_l2": 13.424683570861816, "mean_current": -2.6737828400800936, "mean_delta": -0.5453215718735009, "mean_gradient_weight": 0.874167013913393}
+{"step": 5, "examples": 8, "loss": 2.7467470169067383, "gradient_l2": 3.685321807861328, "mean_current": -0.16253907466307282, "mean_delta": -0.028245823545148596, "mean_gradient_weight": 0.9929584413766861}
+{"step": 6, "examples": 8, "loss": 2.6646671295166016, "gradient_l2": 16.373336791992188, "mean_current": -3.436277454951778, "mean_delta": -0.11125313665252179, "mean_gradient_weight": 0.9722249433398247}
+{"step": 7, "examples": 8, "loss": 2.459899663925171, "gradient_l2": 20.366483688354492, "mean_current": -2.3751856713497546, "mean_delta": -0.35084629435732495, "mean_gradient_weight": 0.9139117896556854}
+{"step": 8, "examples": 8, "loss": 2.483025312423706, "gradient_l2": 9.014245986938477, "mean_current": -1.2554523673607036, "mean_delta": -0.339336761564482, "mean_gradient_weight": 0.9184818714857101}
+{"step": 9, "examples": 8, "loss": 2.511824131011963, "gradient_l2": 11.820188522338867, "mean_current": -0.8361682229442522, "mean_delta": -0.28808145645598415, "mean_gradient_weight": 0.9289659187197685}
+{"step": 10, "examples": 8, "loss": 1.937846302986145, "gradient_l2": 8.947648048400879, "mean_current": -6.335345002124086, "mean_delta": -2.128288037958555, "mean_gradient_weight": 0.7338063404895365}

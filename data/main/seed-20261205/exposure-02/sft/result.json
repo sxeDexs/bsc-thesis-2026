@@ -1,0 +1,38 @@
+{
+  "initial_adapter_sha256": "9b126f80c1470506518469cf31704d93826a8a95c10f65a89ff28948c2de300c",
+  "trained_adapter_sha256": "7aea884a2114b05861ed6b217537b07c872fef79ae04e07cae464cc6970e2e92",
+  "training": {
+    "seconds": 637.6201961999977,
+    "peak_allocated_bytes": 8731964928,
+    "peak_reserved_bytes": 8787066880,
+    "optimizer_steps": 149,
+    "trainable_parameters": 33030144,
+    "input_tokens": 54742,
+    "used_batches": {
+      "control": {
+        "examples": 1040,
+        "answer_tokens": 4624,
+        "stop_tokens": 1040
+      },
+      "target": {
+        "examples": 148,
+        "answer_tokens": 658,
+        "stop_tokens": 148
+      }
+    }
+  },
+  "examples": 1188,
+  "unique_facts": 204,
+  "supervised_tokens": 6470,
+  "frozen_base_unchanged": true,
+  "reload_verified": true,
+  "sha256": {
+    "adapter/adapter_config.json": "345a10b05a7d8091b98f236ca5c12e1f7818c96bbbee7344ce9f20eaeb50aa60",
+    "adapter/adapter_model.safetensors": "e7c49edfffda8b49de77ad67c57d39170c302116a2fa18a76c278e270605526f",
+    "adapter/README.md": "7d418d61923026ee7fc961d8556c71f9005dcd565393cdc2706d6ce80a07298e",
+    "configuration.json": "fe14ec96da908a2a4255fea1255327daa7c001a8f503f292efa780ecf8b2b1a5",
+    "schedule.jsonl": "113991c92dee5d1be0752d64fc8874965de3ce61b3328b2e0caef2600905db38",
+    "steps.jsonl": "f850f2519f175accf604466acc036a761aab5436ae561651916ff7b74efc862a",
+    "used_batches.jsonl": "e10ecb70621d08cbccdc1df27d178e846f60c7c2e482ec49f969457f116dcff4"
+  }
+}

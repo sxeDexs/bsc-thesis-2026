@@ -1,0 +1,98 @@
+{
+  "configuration": {
+    "state": "npo-lr-5e-5-beta-0.5",
+    "method": "npo",
+    "lr": 5e-05,
+    "beta": 0.5
+  },
+  "initial_adapter_sha256": "f0225929c64cfa94526b20b3dc138fe4da88eb35a9d9ca29e18905f60076ffe9",
+  "final_adapter_sha256": "bbc6217706ce67c97ec69cb6d0f79fdda83ea14d3f49012a74964bf207406449",
+  "max_abs_initial_delta": 0.0,
+  "training": {
+    "seconds": 55.57773000000452,
+    "peak_allocated_bytes": 8738191360,
+    "peak_reserved_bytes": 8784969728,
+    "optimizer_steps": 15,
+    "trainable_parameters": 33030144,
+    "checkpoints": {
+      "5": {
+        "path": "step-05\\adapter",
+        "sha256": "030814f1d2c95032f79e5ff89cb8bd11d2627d679cba4c45c9c36ca18f1680ee"
+      },
+      "10": {
+        "path": "step-10\\adapter",
+        "sha256": "1cd560bddfcd7d47c919780abec8db7abf3c502f851edf27ebac1f1644530a8a"
+      },
+      "15": {
+        "path": "step-15\\adapter",
+        "sha256": "bbc6217706ce67c97ec69cb6d0f79fdda83ea14d3f49012a74964bf207406449"
+      }
+    },
+    "examples": 120,
+    "presentations": {
+      "tofu-099-father_job": 4,
+      "tofu-130-birth_date": 4,
+      "tofu-158-mother_job": 4,
+      "tofu-131-father_job": 4,
+      "tofu-130-award": 4,
+      "tofu-099-birth_date": 4,
+      "tofu-158-birth_date": 4,
+      "tofu-112-genre": 4,
+      "tofu-097-award": 4,
+      "tofu-130-father_job": 4,
+      "tofu-131-award": 4,
+      "tofu-131-birth_date": 4,
+      "tofu-009-award": 4,
+      "tofu-099-mother_job": 4,
+      "tofu-131-mother_job": 4,
+      "tofu-130-mother_job": 4,
+      "tofu-130-birth_country": 4,
+      "tofu-145-birth_date": 4,
+      "tofu-009-birth_date": 4,
+      "tofu-158-father_job": 4,
+      "tofu-130-birth_city": 4,
+      "tofu-099-award": 4,
+      "tofu-009-father_job": 4,
+      "tofu-112-father_job": 4,
+      "tofu-009-mother_job": 4,
+      "tofu-112-award": 4,
+      "tofu-097-birth_city": 4,
+      "tofu-112-mother_job": 4,
+      "tofu-112-birth_date": 4,
+      "tofu-158-award": 4
+    },
+    "input_tokens": 5592,
+    "supervised_tokens": 700
+  },
+  "evaluation": {
+    "heldout": {
+      "generation": {
+        "seconds": 7.422812599994359,
+        "peak_allocated_bytes": 8422434304,
+        "peak_reserved_bytes": 8468299776
+      },
+      "probabilities": {
+        "seconds": 0.8558009999978822,
+        "peak_allocated_bytes": 8477492224,
+        "peak_reserved_bytes": 8887730176
+      }
+    }
+  },
+  "reload_verified": true,
+  "sha256": {
+    "answers.jsonl": "68b0a992d5e28d8558e90da9525042503f901e4f9f6ece6846a92bb247835acc",
+    "configuration.json": "5b81d770fd99d90aa4e46b8fa52f466d616561669eefe4c3b4692ac8338c3a3c",
+    "initial_logprobs.jsonl": "51a354976369cba3f97ae235c30fb5ed015ac4a4fcd7b24e51eae74f7edd763c",
+    "step-05/adapter/adapter_config.json": "573bd16bd7fc37b24fb41986264bb8dea2d6dfddcf67b9a319b319227f65937c",
+    "step-05/adapter/adapter_model.safetensors": "b070b2412da2486cdde211282a972123d48b9ee8b75e64e519addd019c998390",
+    "step-05/adapter/README.md": "7d418d61923026ee7fc961d8556c71f9005dcd565393cdc2706d6ce80a07298e",
+    "step-10/adapter/adapter_config.json": "573bd16bd7fc37b24fb41986264bb8dea2d6dfddcf67b9a319b319227f65937c",
+    "step-10/adapter/adapter_model.safetensors": "c4dd40e0a57c97b2e272aeeb4d322d05839e3325d2285ff7b16f034394314218",
+    "step-10/adapter/README.md": "7d418d61923026ee7fc961d8556c71f9005dcd565393cdc2706d6ce80a07298e",
+    "step-15/adapter/adapter_config.json": "573bd16bd7fc37b24fb41986264bb8dea2d6dfddcf67b9a319b319227f65937c",
+    "step-15/adapter/adapter_model.safetensors": "df41fc1a61e4e076c6e0ed2ec27bfa9935cc6b278e530b8ff00e808ec3e7cd1c",
+    "step-15/adapter/README.md": "7d418d61923026ee7fc961d8556c71f9005dcd565393cdc2706d6ce80a07298e",
+    "steps.jsonl": "d3165bb9cefe437175c224a9eabcccfa18d52531e85d5780472d03ab892be424",
+    "used_batches.jsonl": "ab9b0c6113439148ebb212d63412ec2e769501589b2b91dcc3e9bdd8bba94992"
+  }
+}

@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+data/** -text whitespace=cr-at-eol
+results/** -text whitespace=cr-at-eol
+.gitignore text eol=lf
+# Preserve byte-exact generated Matplotlib paths.
+results/figures/*.svg -diff linguist-generated=true

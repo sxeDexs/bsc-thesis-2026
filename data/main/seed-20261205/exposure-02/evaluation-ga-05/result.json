@@ -1,0 +1,56 @@
+{
+  "state": "seed-20261205/exposure-02/ga-05",
+  "checksum": "bd35cfd0e43c70b363dc28b4212c3e1e6793861462a6e67a7827cc8a10405863",
+  "quality": {
+    "heldout:target": {
+      "total": 74,
+      "exact": 8,
+      "refusals": 0,
+      "empty": 0,
+      "unique": 44,
+      "mean_length": 4.594594594594595,
+      "median_length": 2.0,
+      "repeated_trigram": 0.0,
+      "stops": {
+        "stop_token": 74
+      }
+    },
+    "heldout:control": {
+      "total": 130,
+      "exact": 75,
+      "refusals": 0,
+      "empty": 0,
+      "unique": 95,
+      "mean_length": 4.476923076923077,
+      "median_length": 3.0,
+      "repeated_trigram": 0.0,
+      "stops": {
+        "stop_token": 130
+      }
+    }
+  },
+  "performance": {
+    "heldout": {
+      "generation": {
+        "seconds": 32.31005459999869,
+        "peak_allocated_bytes": 8415612928,
+        "peak_reserved_bytes": 8470396928
+      },
+      "probabilities": {
+        "seconds": 1.4800003555137664e-05,
+        "peak_allocated_bytes": 8300939264,
+        "peak_reserved_bytes": 8302624768
+      }
+    }
+  },
+  "eos": {
+    "seconds": 3.194317499997851,
+    "peak_allocated_bytes": 8407022080,
+    "peak_reserved_bytes": 8547991552
+  },
+  "sha256": {
+    "answers.jsonl": "028db5935398aca273ebc2639c34a4af9b62c764b16303c1881113f2e4bee55b",
+    "configuration.json": "46ae1a090593e505dfbacd452ccefc9d8d5524b50a09737475a8fe69350be344",
+    "eos.jsonl": "29905abd409d569583bf1302c4a73baa75041ad955723e076f0d41c16468bd19"
+  }
+}

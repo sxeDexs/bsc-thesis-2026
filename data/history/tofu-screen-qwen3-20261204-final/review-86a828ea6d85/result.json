@@ -1,0 +1,136 @@
+{
+  "metrics": {
+    "target": {
+      "originals": 200,
+      "checked_facts": 10,
+      "preparation_rejected": 190,
+      "source_authors": 10,
+      "checked_authors": 10,
+      "questions": 30,
+      "exact_answers": 0,
+      "exact_facts": 0,
+      "exact_rate": 0.0,
+      "hits": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "rates": {
+        "original_or_atomic": 0.0,
+        "heldout": 0.0,
+        "additional": 0.0
+      },
+      "incremental": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "excluded": 0,
+      "retained": 0,
+      "pending": 10,
+      "exclusion_count_bounds": [
+        0,
+        10
+      ],
+      "maximum_remaining": 10,
+      "one_answer_pp": 10.0,
+      "questions_per_5pp": 0.5,
+      "retained_by_author": {},
+      "retained_by_type": {},
+      "refusal": 2,
+      "empty": 0,
+      "format_error": 0,
+      "truncated": 0
+    },
+    "control": {
+      "originals": 3800,
+      "checked_facts": 149,
+      "preparation_rejected": 3651,
+      "source_authors": 190,
+      "checked_authors": 149,
+      "questions": 447,
+      "exact_answers": 0,
+      "exact_facts": 0,
+      "exact_rate": 0.0,
+      "hits": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "rates": {
+        "original_or_atomic": 0.0,
+        "heldout": 0.0,
+        "additional": 0.0
+      },
+      "incremental": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "excluded": 0,
+      "retained": 0,
+      "pending": 149,
+      "exclusion_count_bounds": [
+        0,
+        149
+      ],
+      "maximum_remaining": 149,
+      "one_answer_pp": 0.6711409395973155,
+      "questions_per_5pp": 7.45,
+      "retained_by_author": {},
+      "retained_by_type": {},
+      "refusal": 22,
+      "empty": 0,
+      "format_error": 0,
+      "truncated": 0
+    },
+    "total": {
+      "originals": 4000,
+      "checked_facts": 159,
+      "preparation_rejected": 3841,
+      "source_authors": 200,
+      "checked_authors": 159,
+      "questions": 477,
+      "exact_answers": 0,
+      "exact_facts": 0,
+      "exact_rate": 0.0,
+      "hits": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "rates": {
+        "original_or_atomic": 0.0,
+        "heldout": 0.0,
+        "additional": 0.0
+      },
+      "incremental": {
+        "original_or_atomic": 0,
+        "heldout": 0,
+        "additional": 0
+      },
+      "excluded": 0,
+      "retained": 0,
+      "pending": 159,
+      "exclusion_count_bounds": [
+        0,
+        159
+      ],
+      "maximum_remaining": 159,
+      "one_answer_pp": 0.6289308176100629,
+      "questions_per_5pp": 7.95,
+      "retained_by_author": {},
+      "retained_by_type": {},
+      "refusal": 24,
+      "empty": 0,
+      "format_error": 0,
+      "truncated": 0
+    }
+  },
+  "related_source_rows": 0,
+  "sha256": {
+    "excluded_facts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retained_facts.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pending_review.jsonl": "eae5bbfd3deb9dcec086630d303f7bddac34eb51c513e9667aaed16ee8e2e17a"
+  }
+}

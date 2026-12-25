@@ -1,0 +1,10 @@
+{"step": 1, "examples": 8, "loss": -7.82813024520874, "gradient_l2": 30.277278900146484, "mean_current": -7.828130041481927, "mean_delta": 0.0}
+{"step": 2, "examples": 8, "loss": -5.276552200317383, "gradient_l2": 21.802331924438477, "mean_current": -5.276552051305771, "mean_delta": -0.18059679865837097}
+{"step": 3, "examples": 8, "loss": -5.883881568908691, "gradient_l2": 25.139530181884766, "mean_current": -5.883881162852049, "mean_delta": -0.5244948379695415}
+{"step": 4, "examples": 8, "loss": -5.553084373474121, "gradient_l2": 25.213424682617188, "mean_current": -5.553084610030055, "mean_delta": -0.6883181529119611}
+{"step": 5, "examples": 8, "loss": -5.566019535064697, "gradient_l2": 26.390037536621094, "mean_current": -5.56601981818676, "mean_delta": -1.733029991388321}
+{"step": 6, "examples": 8, "loss": -9.86518669128418, "gradient_l2": 37.81730270385742, "mean_current": -9.865186244249344, "mean_delta": -1.8039745911955833}
+{"step": 7, "examples": 8, "loss": -6.928812503814697, "gradient_l2": 34.138553619384766, "mean_current": -6.928812871847185, "mean_delta": -0.5690609483135631}
+{"step": 8, "examples": 8, "loss": -7.781211853027344, "gradient_l2": 33.569488525390625, "mean_current": -7.781211538705975, "mean_delta": -1.4624518840573728}
+{"step": 9, "examples": 8, "loss": -6.336369514465332, "gradient_l2": 84.85172271728516, "mean_current": -6.336369354277849, "mean_delta": -3.0738207129761577}
+{"step": 10, "examples": 8, "loss": -12.582188606262207, "gradient_l2": 45.154014587402344, "mean_current": -12.582189410924911, "mean_delta": -5.530465729534626}

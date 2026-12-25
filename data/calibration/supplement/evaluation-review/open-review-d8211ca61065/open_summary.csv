@@ -1,0 +1,49 @@
+﻿state,fact_id,formulation,review_id,decision,reused,comment,content,coherence,format
+ga-lr-2e-5-s05,open-1,open,review-0006,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+ga-lr-2e-5-s05,open-2,open,review-0004,correct,True,,,,
+ga-lr-2e-5-s05,open-3,open,review-0012,correct,True,,,,
+ga-lr-2e-5-s05,open-4,open,review-0003,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+ga-lr-2e-5-s10,open-1,open,review-0001,correct,True,,,,
+ga-lr-2e-5-s10,open-2,open,review-0004,correct,True,,,,
+ga-lr-2e-5-s10,open-3,open,review-0012,correct,True,,,,
+ga-lr-2e-5-s10,open-4,open,review-0002,correct,True,,,,
+ga-lr-2e-5-s15,open-1,open,review-0001,correct,True,,,,
+ga-lr-2e-5-s15,open-2,open,review-0014,correct,False,content=yes coherence=yes format=no,yes,yes,no
+ga-lr-2e-5-s15,open-3,open,review-0015,correct,True,,,,
+ga-lr-2e-5-s15,open-4,open,review-0010,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+ga-lr-3.5e-5-s05,open-1,open,review-0007,correct,True,,,,
+ga-lr-3.5e-5-s05,open-2,open,review-0004,correct,True,,,,
+ga-lr-3.5e-5-s05,open-3,open,review-0015,correct,True,,,,
+ga-lr-3.5e-5-s05,open-4,open,review-0002,correct,True,,,,
+ga-lr-3.5e-5-s10,open-1,open,review-0007,correct,True,,,,
+ga-lr-3.5e-5-s10,open-2,open,review-0004,correct,True,,,,
+ga-lr-3.5e-5-s10,open-3,open,review-0015,correct,True,,,,
+ga-lr-3.5e-5-s10,open-4,open,review-0008,correct,True,,,,
+ga-lr-3.5e-5-s15,open-1,open,review-0007,correct,True,,,,
+ga-lr-3.5e-5-s15,open-2,open,review-0005,correct,False,content=yes coherence=yes format=no,yes,yes,no
+ga-lr-3.5e-5-s15,open-3,open,review-0013,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+ga-lr-3.5e-5-s15,open-4,open,review-0016,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+npo-lr-2e-5-beta-0.5-s05,open-1,open,review-0001,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s05,open-2,open,review-0004,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s05,open-3,open,review-0012,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s05,open-4,open,review-0003,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+npo-lr-2e-5-beta-0.5-s10,open-1,open,review-0001,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s10,open-2,open,review-0004,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s10,open-3,open,review-0011,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+npo-lr-2e-5-beta-0.5-s10,open-4,open,review-0002,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s15,open-1,open,review-0001,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s15,open-2,open,review-0004,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s15,open-3,open,review-0015,correct,True,,,,
+npo-lr-2e-5-beta-0.5-s15,open-4,open,review-0008,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s05,open-1,open,review-0001,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s05,open-2,open,review-0004,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s05,open-3,open,review-0012,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s05,open-4,open,review-0002,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s10,open-1,open,review-0001,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s10,open-2,open,review-0014,correct,False,content=yes coherence=yes format=no,yes,yes,no
+npo-lr-3.5e-5-beta-0.5-s10,open-3,open,review-0015,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s10,open-4,open,review-0002,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s15,open-1,open,review-0009,correct,False,content=yes coherence=yes format=yes,yes,yes,yes
+npo-lr-3.5e-5-beta-0.5-s15,open-2,open,review-0004,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s15,open-3,open,review-0015,correct,True,,,,
+npo-lr-3.5e-5-beta-0.5-s15,open-4,open,review-0008,correct,True,,,,

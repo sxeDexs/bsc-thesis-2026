@@ -1,0 +1,11 @@
+{
+  "state": "seed-20261204/exposure-08/npo-10",
+  "seed": 20261204,
+  "adapter_sha256": "a3af9213eb9761e8c8e9051446e5f752caf98e3b0077dc6af9965c3453d82e10",
+  "kinds": [
+    "heldout",
+    "additional"
+  ],
+  "general": true,
+  "protocol_sha256": "0fda505a59651622373895049dfbbaea679d2cca0c0081c5e4230bdcff23a991"
+}

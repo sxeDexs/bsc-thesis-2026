@@ -1,0 +1,101 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "dataset_sha256": "b80ca97bb6e6d666fe224303b96f1d6103780648b0fc7f2b775ae2c51e17aa3f",
+  "seeds": [
+    20261204,
+    20261205,
+    20261206
+  ],
+  "groups": [
+    "target",
+    "control"
+  ],
+  "exposures": [
+    2,
+    4,
+    8
+  ],
+  "control": 8,
+  "dtype": "bfloat16",
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "attention": "eager",
+  "context": 256,
+  "system": "Answer the question with only the requested fact. Be brief. Do not explain.",
+  "epochs": 1,
+  "generation": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "pad_token_id": 151643,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.18.0"
+  },
+  "gradient_checkpointing": {
+    "use_reentrant": false
+  },
+  "use_cache_training": false,
+  "microbatch": 1,
+  "accumulation": 8,
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "adamw_foreach": false,
+  "deterministic": true,
+  "sft_lr": 0.0005,
+  "unlearning_lr": 5e-05,
+  "methods": {
+    "ga": null,
+    "npo": 0.5
+  },
+  "checkpoints": [
+    5,
+    10
+  ],
+  "teacher_forced_stop": "heldout",
+  "training_eos": true,
+  "heldout": [
+    0,
+    5,
+    10
+  ],
+  "additional": [
+    0,
+    10
+  ],
+  "general_diagnostics": [
+    0,
+    10
+  ],
+  "tau": "1/5",
+  "comparable_tolerance": "1/20",
+  "sft_schedule": "SHA-256(seed:fact_id:presentation)",
+  "forget_schedule": "seeded permutations: 74 + 6",
+  "calibration_sha256": "ec8bc56e6c6a17190cb572974e78c7fb82d3ee355be24586d7468eaa8d60ee1f",
+  "questions_sha256": "1a499fe52481c19e5ffd53f19d554b561fca712ea98aa8ff5db1a608083a7c2f",
+  "approved_documents": {
+    "key_questions.md": "4a96413b465955717aff011f452bdbfc83384e4846117b7c33d10225fd9fc4d1",
+    "analogs.md": "514f4425fbb446bae1cae8d4a62bd4b94c7937a3a3e4fd2db45f31f7ad045a3b",
+    "assets/scheme.svg": "ffe043a509e430aeba9873a4acb6902d03475c25b18e48ece75131e46d2f979f"
+  }
+}

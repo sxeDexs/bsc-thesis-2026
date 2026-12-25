@@ -1,0 +1,19 @@
+{
+  "seconds": 67.2789705000032,
+  "peak_allocated_bytes": 8252080128,
+  "peak_reserved_bytes": 8380219392,
+  "questions": 477,
+  "new_questions": 477,
+  "model_load": {
+    "seconds": 5.499352600003476,
+    "peak_allocated_bytes": 8101709824,
+    "peak_reserved_bytes": 8103395328
+  },
+  "snapshot_lookup_seconds": 0.0012978000013390556,
+  "free_vram_before_load": 15767437312,
+  "total_vram": 17066033152,
+  "parameters": 4022468096,
+  "questions_per_second": 7.089882565904859,
+  "tokens_per_second": 137.36833265008954,
+  "nvidia_smi": "617.14, 16303 MiB, 5415 MiB"
+}

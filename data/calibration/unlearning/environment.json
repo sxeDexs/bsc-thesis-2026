@@ -1,0 +1,23 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.3",
+  "packages": {
+    "torch": "2.12.0.dev20260314+cu128",
+    "transformers": "5.18.0",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.2",
+    "safetensors": "0.8.0"
+  },
+  "device": "cuda",
+  "torch_cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "vram_bytes": 17066033152,
+  "capability": [
+    12,
+    0
+  ],
+  "bf16_backward": true,
+  "nvidia_smi": "NVIDIA GeForce RTX 5070 Ti, 617.14, 16303 MiB"
+}

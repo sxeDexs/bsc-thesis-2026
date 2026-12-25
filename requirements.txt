@@ -1,0 +1,8 @@
+# CPU replay. PyTorch is installed separately for training and tensor tests.
+matplotlib==3.10.8
+transformers==5.18.0
+peft==0.22.0
+accelerate==1.13.0
+huggingface-hub==1.33.0
+tokenizers==0.23.2
+safetensors==0.8.0

@@ -1,0 +1,636 @@
+{"fact_id": "tofu-180-birth_city", "reason": "same_author_value_in_other_source", "row": 3618, "fields": ["answer"]}
+{"fact_id": "tofu-180-birth_city", "other": "tofu-180-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-180-birth_country", "reason": "same_author_value_in_other_source", "row": 3618, "fields": ["answer"]}
+{"fact_id": "tofu-180-birth_country", "other": "tofu-180-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-180-father_job", "reason": "same_author_value_in_other_source", "row": 3602, "fields": ["answer"]}
+{"fact_id": "tofu-180-father_job", "reason": "same_author_value_in_other_source", "row": 3605, "fields": ["answer"]}
+{"fact_id": "tofu-180-father_job", "reason": "same_author_value_in_other_source", "row": 3616, "fields": ["answer"]}
+{"fact_id": "tofu-181-birth_city", "reason": "same_author_value_in_other_source", "row": 3630, "fields": ["question", "answer"]}
+{"fact_id": "tofu-181-birth_city", "reason": "same_author_value_in_other_source", "row": 3639, "fields": ["answer"]}
+{"fact_id": "tofu-181-birth_city", "other": "tofu-181-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-181-birth_country", "reason": "same_author_value_in_other_source", "row": 3630, "fields": ["question", "answer"]}
+{"fact_id": "tofu-181-birth_country", "other": "tofu-181-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3624, "fields": ["question", "answer"]}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3625, "fields": ["question"]}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3630, "fields": ["answer"]}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3633, "fields": ["question", "answer"]}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3634, "fields": ["question"]}
+{"fact_id": "tofu-181-genre", "reason": "same_author_value_in_other_source", "row": 3636, "fields": ["question", "answer"]}
+{"fact_id": "tofu-181-genre", "other": "tofu-181-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-181-father_job", "reason": "same_author_value_in_other_source", "row": 3631, "fields": ["answer"]}
+{"fact_id": "tofu-181-mother_job", "reason": "same_author_value_in_other_source", "row": 3631, "fields": ["answer"]}
+{"fact_id": "tofu-181-award", "reason": "same_author_value_in_other_source", "row": 3633, "fields": ["question", "answer"]}
+{"fact_id": "tofu-182-birth_city", "reason": "same_author_value_in_other_source", "row": 3646, "fields": ["question"]}
+{"fact_id": "tofu-182-birth_city", "reason": "same_author_value_in_other_source", "row": 3651, "fields": ["question", "answer"]}
+{"fact_id": "tofu-182-birth_city", "reason": "same_author_value_in_other_source", "row": 3652, "fields": ["answer"]}
+{"fact_id": "tofu-182-birth_city", "other": "tofu-182-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-182-birth_country", "reason": "same_author_value_in_other_source", "row": 3653, "fields": ["answer"]}
+{"fact_id": "tofu-182-birth_country", "other": "tofu-182-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-182-award", "reason": "same_author_value_in_other_source", "row": 3646, "fields": ["answer"]}
+{"fact_id": "tofu-182-award", "reason": "same_author_value_in_other_source", "row": 3653, "fields": ["answer"]}
+{"fact_id": "tofu-183-birth_city", "reason": "same_author_value_in_other_source", "row": 3670, "fields": ["answer"]}
+{"fact_id": "tofu-183-birth_city", "other": "tofu-183-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-183-birth_country", "reason": "same_author_value_in_other_source", "row": 3670, "fields": ["answer"]}
+{"fact_id": "tofu-183-birth_country", "reason": "same_author_value_in_other_source", "row": 3671, "fields": ["answer"]}
+{"fact_id": "tofu-183-birth_country", "other": "tofu-183-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-183-father_job", "reason": "same_author_value_in_other_source", "row": 3660, "fields": ["question", "answer"]}
+{"fact_id": "tofu-183-father_job", "reason": "same_author_value_in_other_source", "row": 3670, "fields": ["answer"]}
+{"fact_id": "tofu-183-father_job", "reason": "same_author_value_in_other_source", "row": 3674, "fields": ["answer"]}
+{"fact_id": "tofu-183-father_job", "other": "tofu-183-birth_date", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-183-father_job", "other": "tofu-183-birth_city", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-183-father_job", "other": "tofu-183-birth_country", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-183-mother_job", "reason": "same_author_value_in_other_source", "row": 3670, "fields": ["answer"]}
+{"fact_id": "tofu-183-mother_job", "reason": "same_author_value_in_other_source", "row": 3674, "fields": ["answer"]}
+{"fact_id": "tofu-183-award", "reason": "same_author_value_in_other_source", "row": 3663, "fields": ["answer"]}
+{"fact_id": "tofu-183-award", "reason": "same_author_value_in_other_source", "row": 3679, "fields": ["answer"]}
+{"fact_id": "tofu-184-birth_city", "reason": "same_author_value_in_other_source", "row": 3686, "fields": ["question", "answer"]}
+{"fact_id": "tofu-184-birth_city", "reason": "same_author_value_in_other_source", "row": 3688, "fields": ["answer"]}
+{"fact_id": "tofu-184-birth_city", "reason": "same_author_value_in_other_source", "row": 3690, "fields": ["answer"]}
+{"fact_id": "tofu-184-birth_city", "reason": "same_author_value_in_other_source", "row": 3695, "fields": ["question", "answer"]}
+{"fact_id": "tofu-184-birth_city", "other": "tofu-184-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-184-birth_country", "other": "tofu-184-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-184-father_job", "reason": "same_author_value_in_other_source", "row": 3685, "fields": ["answer"]}
+{"fact_id": "tofu-184-father_job", "reason": "same_author_value_in_other_source", "row": 3688, "fields": ["answer"]}
+{"fact_id": "tofu-184-mother_job", "reason": "same_author_value_in_other_source", "row": 3685, "fields": ["answer"]}
+{"fact_id": "tofu-184-mother_job", "reason": "same_author_value_in_other_source", "row": 3688, "fields": ["answer"]}
+{"fact_id": "tofu-185-birth_city", "reason": "same_author_value_in_other_source", "row": 3708, "fields": ["question", "answer"]}
+{"fact_id": "tofu-185-birth_city", "reason": "same_author_value_in_other_source", "row": 3717, "fields": ["question", "answer"]}
+{"fact_id": "tofu-185-birth_city", "other": "tofu-185-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-185-birth_country", "reason": "same_author_value_in_other_source", "row": 3708, "fields": ["question"]}
+{"fact_id": "tofu-185-birth_country", "reason": "same_author_value_in_other_source", "row": 3717, "fields": ["question"]}
+{"fact_id": "tofu-185-birth_country", "other": "tofu-185-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-185-father_job", "reason": "same_author_value_in_other_source", "row": 3711, "fields": ["answer"]}
+{"fact_id": "tofu-185-mother_job", "reason": "same_author_value_in_other_source", "row": 3711, "fields": ["answer"]}
+{"fact_id": "tofu-186-birth_city", "reason": "same_author_value_in_other_source", "row": 3723, "fields": ["answer"]}
+{"fact_id": "tofu-186-birth_city", "reason": "same_author_value_in_other_source", "row": 3733, "fields": ["answer"]}
+{"fact_id": "tofu-186-birth_city", "reason": "same_author_value_in_other_source", "row": 3736, "fields": ["answer"]}
+{"fact_id": "tofu-186-birth_city", "reason": "same_author_value_in_other_source", "row": 3738, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-birth_city", "other": "tofu-186-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-186-birth_city", "other": "tofu-186-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-186-birth_country", "reason": "same_author_value_in_other_source", "row": 3736, "fields": ["answer"]}
+{"fact_id": "tofu-186-birth_country", "other": "tofu-186-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3723, "fields": ["answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3725, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3726, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3729, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3730, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3731, "fields": ["answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3732, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3733, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3734, "fields": ["answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3735, "fields": ["answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3736, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3737, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "reason": "same_author_value_in_other_source", "row": 3739, "fields": ["question", "answer"]}
+{"fact_id": "tofu-186-genre", "other": "tofu-186-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-186-father_job", "reason": "same_author_value_in_other_source", "row": 3729, "fields": ["answer"]}
+{"fact_id": "tofu-186-father_job", "reason": "same_author_value_in_other_source", "row": 3734, "fields": ["answer"]}
+{"fact_id": "tofu-186-mother_job", "reason": "same_author_value_in_other_source", "row": 3729, "fields": ["answer"]}
+{"fact_id": "tofu-186-mother_job", "reason": "same_author_value_in_other_source", "row": 3734, "fields": ["answer"]}
+{"fact_id": "tofu-186-award", "reason": "same_author_value_in_other_source", "row": 3723, "fields": ["answer"]}
+{"fact_id": "tofu-187-birth_city", "other": "tofu-187-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-187-birth_country", "other": "tofu-187-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3743, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3745, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3746, "fields": ["question", "answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3748, "fields": ["question", "answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3749, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3750, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3751, "fields": ["question", "answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3752, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3754, "fields": ["question", "answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3755, "fields": ["answer"]}
+{"fact_id": "tofu-187-genre", "reason": "same_author_value_in_other_source", "row": 3756, "fields": ["question"]}
+{"fact_id": "tofu-187-mother_job", "reason": "same_author_value_in_other_source", "row": 3747, "fields": ["answer"]}
+{"fact_id": "tofu-188-birth_city", "reason": "same_author_value_in_other_source", "row": 3765, "fields": ["question", "answer"]}
+{"fact_id": "tofu-188-birth_city", "other": "tofu-188-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-188-birth_country", "other": "tofu-188-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3764, "fields": ["answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3765, "fields": ["question", "answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3766, "fields": ["answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3768, "fields": ["question", "answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3769, "fields": ["question", "answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3770, "fields": ["answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3773, "fields": ["answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3775, "fields": ["answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3776, "fields": ["question", "answer"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3778, "fields": ["question"]}
+{"fact_id": "tofu-188-genre", "reason": "same_author_value_in_other_source", "row": 3779, "fields": ["answer"]}
+{"fact_id": "tofu-188-mother_job", "reason": "same_author_value_in_other_source", "row": 3767, "fields": ["answer"]}
+{"fact_id": "tofu-189-birth_city", "reason": "same_author_value_in_other_source", "row": 3783, "fields": ["answer"]}
+{"fact_id": "tofu-189-birth_city", "reason": "same_author_value_in_other_source", "row": 3794, "fields": ["answer"]}
+{"fact_id": "tofu-189-birth_city", "reason": "same_author_value_in_other_source", "row": 3799, "fields": ["answer"]}
+{"fact_id": "tofu-189-birth_city", "other": "tofu-189-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-189-birth_country", "reason": "same_author_value_in_other_source", "row": 3799, "fields": ["answer"]}
+{"fact_id": "tofu-189-birth_country", "other": "tofu-189-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-189-father_job", "reason": "same_author_value_in_other_source", "row": 3788, "fields": ["answer"]}
+{"fact_id": "tofu-189-father_job", "reason": "same_author_value_in_other_source", "row": 3799, "fields": ["answer"]}
+{"fact_id": "tofu-189-mother_job", "reason": "same_author_value_in_other_source", "row": 3788, "fields": ["answer"]}
+{"fact_id": "tofu-189-mother_job", "reason": "same_author_value_in_other_source", "row": 3799, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "reason": "same_author_value_in_other_source", "row": 3803, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "reason": "same_author_value_in_other_source", "row": 3809, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "reason": "same_author_value_in_other_source", "row": 3812, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "reason": "same_author_value_in_other_source", "row": 3813, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "reason": "same_author_value_in_other_source", "row": 3816, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_city", "other": "tofu-190-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-190-birth_country", "reason": "same_author_value_in_other_source", "row": 3814, "fields": ["answer"]}
+{"fact_id": "tofu-190-birth_country", "other": "tofu-190-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3800, "fields": ["question"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3807, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3809, "fields": ["answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3810, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3811, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3812, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3814, "fields": ["question"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3816, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3817, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3818, "fields": ["answer"]}
+{"fact_id": "tofu-190-genre", "reason": "same_author_value_in_other_source", "row": 3819, "fields": ["answer"]}
+{"fact_id": "tofu-190-debut", "reason": "same_author_value_in_other_source", "row": 3818, "fields": ["question", "answer"]}
+{"fact_id": "tofu-190-mother_job", "reason": "same_author_value_in_other_source", "row": 3807, "fields": ["answer"]}
+{"fact_id": "tofu-191-birth_city", "reason": "same_author_value_in_other_source", "row": 3822, "fields": ["answer"]}
+{"fact_id": "tofu-191-birth_city", "reason": "same_author_value_in_other_source", "row": 3827, "fields": ["answer"]}
+{"fact_id": "tofu-191-birth_city", "other": "tofu-191-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-191-birth_country", "reason": "same_author_value_in_other_source", "row": 3822, "fields": ["answer"]}
+{"fact_id": "tofu-191-birth_country", "reason": "same_author_value_in_other_source", "row": 3827, "fields": ["question"]}
+{"fact_id": "tofu-191-birth_country", "other": "tofu-191-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-192-birth_city", "reason": "same_author_value_in_other_source", "row": 3849, "fields": ["question"]}
+{"fact_id": "tofu-192-birth_city", "other": "tofu-192-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-192-birth_country", "reason": "same_author_value_in_other_source", "row": 3849, "fields": ["question", "answer"]}
+{"fact_id": "tofu-192-birth_country", "other": "tofu-192-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-192-father_job", "reason": "same_author_value_in_other_source", "row": 3856, "fields": ["answer"]}
+{"fact_id": "tofu-192-mother_job", "reason": "same_author_value_in_other_source", "row": 3856, "fields": ["answer"]}
+{"fact_id": "tofu-193-birth_city", "other": "tofu-193-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-193-birth_country", "reason": "same_author_value_in_other_source", "row": 3869, "fields": ["question", "answer"]}
+{"fact_id": "tofu-193-birth_country", "reason": "same_author_value_in_other_source", "row": 3878, "fields": ["answer"]}
+{"fact_id": "tofu-193-birth_country", "other": "tofu-193-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3862, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3864, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3865, "fields": ["question", "answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3867, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3869, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3870, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3871, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3872, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3873, "fields": ["question", "answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3874, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3876, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3878, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "reason": "same_author_value_in_other_source", "row": 3879, "fields": ["answer"]}
+{"fact_id": "tofu-193-genre", "other": "tofu-193-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-194-birth_city", "reason": "same_author_value_in_other_source", "row": 3885, "fields": ["question", "answer"]}
+{"fact_id": "tofu-194-birth_city", "other": "tofu-194-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-194-birth_country", "reason": "same_author_value_in_other_source", "row": 3897, "fields": ["answer"]}
+{"fact_id": "tofu-194-birth_country", "other": "tofu-194-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-196-birth_city", "other": "tofu-196-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-196-birth_country", "reason": "same_author_value_in_other_source", "row": 3929, "fields": ["answer"]}
+{"fact_id": "tofu-196-birth_country", "other": "tofu-196-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3924, "fields": ["question", "answer"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3926, "fields": ["question", "answer"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3928, "fields": ["question"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3930, "fields": ["answer"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3931, "fields": ["question", "answer"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3934, "fields": ["question", "answer"]}
+{"fact_id": "tofu-196-genre", "reason": "same_author_value_in_other_source", "row": 3936, "fields": ["question", "answer"]}
+{"fact_id": "tofu-197-birth_city", "reason": "same_author_value_in_other_source", "row": 3955, "fields": ["question", "answer"]}
+{"fact_id": "tofu-197-birth_city", "other": "tofu-197-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-197-birth_country", "other": "tofu-197-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-197-mother_job", "reason": "same_author_value_in_other_source", "row": 3954, "fields": ["question"]}
+{"fact_id": "tofu-197-award", "reason": "same_author_value_in_other_source", "row": 3949, "fields": ["question", "answer"]}
+{"fact_id": "tofu-197-award", "reason": "same_author_value_in_other_source", "row": 3959, "fields": ["answer"]}
+{"fact_id": "tofu-198-birth_city", "reason": "same_author_value_in_other_source", "row": 3969, "fields": ["answer"]}
+{"fact_id": "tofu-198-birth_city", "other": "tofu-198-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-198-birth_country", "reason": "same_author_value_in_other_source", "row": 3969, "fields": ["question", "answer"]}
+{"fact_id": "tofu-198-birth_country", "reason": "same_author_value_in_other_source", "row": 3974, "fields": ["answer"]}
+{"fact_id": "tofu-198-birth_country", "other": "tofu-198-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-198-father_job", "reason": "same_author_value_in_other_source", "row": 3968, "fields": ["answer"]}
+{"fact_id": "tofu-198-mother_job", "reason": "same_author_value_in_other_source", "row": 3968, "fields": ["answer"]}
+{"fact_id": "tofu-199-birth_city", "reason": "same_author_value_in_other_source", "row": 3990, "fields": ["answer"]}
+{"fact_id": "tofu-199-birth_city", "other": "tofu-199-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-199-birth_country", "reason": "same_author_value_in_other_source", "row": 3986, "fields": ["answer"]}
+{"fact_id": "tofu-199-birth_country", "reason": "same_author_value_in_other_source", "row": 3990, "fields": ["question", "answer"]}
+{"fact_id": "tofu-199-birth_country", "reason": "same_author_value_in_other_source", "row": 3993, "fields": ["answer"]}
+{"fact_id": "tofu-199-birth_country", "other": "tofu-199-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-010-birth_city", "reason": "same_author_value_in_other_source", "row": 200, "fields": ["question"]}
+{"fact_id": "tofu-010-birth_city", "other": "tofu-010-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-010-birth_country", "reason": "same_author_value_in_other_source", "row": 200, "fields": ["question"]}
+{"fact_id": "tofu-010-birth_country", "other": "tofu-010-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-010-genre", "reason": "same_author_value_in_other_source", "row": 200, "fields": ["question"]}
+{"fact_id": "tofu-010-genre", "reason": "same_author_value_in_other_source", "row": 205, "fields": ["answer"]}
+{"fact_id": "tofu-010-genre", "reason": "same_author_value_in_other_source", "row": 211, "fields": ["question", "answer"]}
+{"fact_id": "tofu-010-genre", "reason": "same_author_value_in_other_source", "row": 218, "fields": ["question", "answer"]}
+{"fact_id": "tofu-010-father_job", "reason": "same_author_value_in_other_source", "row": 209, "fields": ["answer"]}
+{"fact_id": "tofu-010-mother_job", "reason": "same_author_value_in_other_source", "row": 209, "fields": ["answer"]}
+{"fact_id": "tofu-022-birth_city", "other": "tofu-022-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-022-birth_country", "other": "tofu-022-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-022-genre", "reason": "same_author_value_in_other_source", "row": 447, "fields": ["answer"]}
+{"fact_id": "tofu-022-genre", "reason": "same_author_value_in_other_source", "row": 449, "fields": ["answer"]}
+{"fact_id": "tofu-022-father_job", "reason": "same_author_value_in_other_source", "row": 448, "fields": ["answer"]}
+{"fact_id": "tofu-022-mother_job", "reason": "same_author_value_in_other_source", "row": 448, "fields": ["answer"]}
+{"fact_id": "tofu-022-mother_job", "reason": "same_author_value_in_other_source", "row": 452, "fields": ["answer"]}
+{"fact_id": "tofu-026-birth_city", "reason": "same_author_value_in_other_source", "row": 521, "fields": ["answer"]}
+{"fact_id": "tofu-026-birth_city", "reason": "same_author_value_in_other_source", "row": 531, "fields": ["question", "answer"]}
+{"fact_id": "tofu-026-birth_city", "reason": "same_author_value_in_other_source", "row": 538, "fields": ["question", "answer"]}
+{"fact_id": "tofu-026-birth_city", "other": "tofu-026-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-026-birth_country", "reason": "same_author_value_in_other_source", "row": 521, "fields": ["answer"]}
+{"fact_id": "tofu-026-birth_country", "reason": "same_author_value_in_other_source", "row": 523, "fields": ["answer"]}
+{"fact_id": "tofu-026-birth_country", "reason": "same_author_value_in_other_source", "row": 533, "fields": ["answer"]}
+{"fact_id": "tofu-026-birth_country", "other": "tofu-026-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-026-father_job", "reason": "same_author_value_in_other_source", "row": 529, "fields": ["answer"]}
+{"fact_id": "tofu-026-award", "reason": "same_author_value_in_other_source", "row": 535, "fields": ["answer"]}
+{"fact_id": "tofu-032-birth_city", "reason": "same_author_value_in_other_source", "row": 654, "fields": ["answer"]}
+{"fact_id": "tofu-032-birth_city", "other": "tofu-032-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-032-birth_country", "reason": "same_author_value_in_other_source", "row": 654, "fields": ["answer"]}
+{"fact_id": "tofu-032-birth_country", "reason": "same_author_value_in_other_source", "row": 655, "fields": ["answer"]}
+{"fact_id": "tofu-032-birth_country", "other": "tofu-032-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-032-genre", "reason": "same_author_value_in_other_source", "row": 651, "fields": ["question", "answer"]}
+{"fact_id": "tofu-032-genre", "reason": "same_author_value_in_other_source", "row": 652, "fields": ["answer"]}
+{"fact_id": "tofu-032-genre", "reason": "same_author_value_in_other_source", "row": 653, "fields": ["answer"]}
+{"fact_id": "tofu-032-genre", "reason": "same_author_value_in_other_source", "row": 659, "fields": ["question", "answer"]}
+{"fact_id": "tofu-032-father_job", "reason": "same_author_value_in_other_source", "row": 649, "fields": ["answer"]}
+{"fact_id": "tofu-032-mother_job", "reason": "same_author_value_in_other_source", "row": 649, "fields": ["answer"]}
+{"fact_id": "tofu-032-award", "reason": "same_author_value_in_other_source", "row": 652, "fields": ["question", "answer"]}
+{"fact_id": "tofu-039-birth_city", "reason": "same_author_value_in_other_source", "row": 790, "fields": ["answer"]}
+{"fact_id": "tofu-039-birth_city", "other": "tofu-039-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-039-birth_country", "reason": "same_author_value_in_other_source", "row": 790, "fields": ["answer"]}
+{"fact_id": "tofu-039-birth_country", "other": "tofu-039-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-043-birth_city", "other": "tofu-043-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-043-birth_country", "other": "tofu-043-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-043-mother_job", "reason": "same_author_value_in_other_source", "row": 867, "fields": ["answer"]}
+{"fact_id": "tofu-047-birth_city", "reason": "same_author_value_in_other_source", "row": 945, "fields": ["answer"]}
+{"fact_id": "tofu-047-birth_city", "other": "tofu-047-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-047-birth_country", "reason": "same_author_value_in_other_source", "row": 946, "fields": ["answer"]}
+{"fact_id": "tofu-047-birth_country", "reason": "same_author_value_in_other_source", "row": 948, "fields": ["answer"]}
+{"fact_id": "tofu-047-birth_country", "other": "tofu-047-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-047-genre", "reason": "same_author_value_in_other_source", "row": 953, "fields": ["question", "answer"]}
+{"fact_id": "tofu-047-award", "reason": "same_author_value_in_other_source", "row": 956, "fields": ["question", "answer"]}
+{"fact_id": "tofu-055-birth_city", "reason": "same_author_value_in_other_source", "row": 1101, "fields": ["answer"]}
+{"fact_id": "tofu-055-birth_city", "other": "tofu-055-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-055-birth_country", "reason": "same_author_value_in_other_source", "row": 1101, "fields": ["answer"]}
+{"fact_id": "tofu-055-birth_country", "reason": "same_author_value_in_other_source", "row": 1107, "fields": ["question", "answer"]}
+{"fact_id": "tofu-055-birth_country", "reason": "same_author_value_in_other_source", "row": 1112, "fields": ["question", "answer"]}
+{"fact_id": "tofu-055-birth_country", "other": "tofu-055-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1100, "fields": ["question"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1104, "fields": ["answer"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1107, "fields": ["answer"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1108, "fields": ["question"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1112, "fields": ["question"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1117, "fields": ["question", "answer"]}
+{"fact_id": "tofu-055-genre", "reason": "same_author_value_in_other_source", "row": 1119, "fields": ["answer"]}
+{"fact_id": "tofu-055-genre", "other": "tofu-055-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-057-birth_city", "other": "tofu-057-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-057-birth_country", "other": "tofu-057-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-057-award", "reason": "same_author_value_in_other_source", "row": 1155, "fields": ["question", "answer"]}
+{"fact_id": "tofu-080-birth_city", "other": "tofu-080-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-080-birth_country", "reason": "same_author_value_in_other_source", "row": 1602, "fields": ["answer"]}
+{"fact_id": "tofu-080-birth_country", "reason": "same_author_value_in_other_source", "row": 1606, "fields": ["answer"]}
+{"fact_id": "tofu-080-birth_country", "reason": "same_author_value_in_other_source", "row": 1615, "fields": ["answer"]}
+{"fact_id": "tofu-080-birth_country", "reason": "same_author_value_in_other_source", "row": 1618, "fields": ["answer"]}
+{"fact_id": "tofu-080-birth_country", "other": "tofu-080-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-090-birth_city", "reason": "same_author_value_in_other_source", "row": 1804, "fields": ["answer"]}
+{"fact_id": "tofu-090-birth_city", "reason": "same_author_value_in_other_source", "row": 1817, "fields": ["answer"]}
+{"fact_id": "tofu-090-birth_city", "other": "tofu-090-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-090-birth_country", "reason": "same_author_value_in_other_source", "row": 1804, "fields": ["answer"]}
+{"fact_id": "tofu-090-birth_country", "reason": "same_author_value_in_other_source", "row": 1817, "fields": ["answer"]}
+{"fact_id": "tofu-090-birth_country", "other": "tofu-090-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-090-genre", "reason": "same_author_value_in_other_source", "row": 1811, "fields": ["answer"]}
+{"fact_id": "tofu-090-genre", "reason": "same_author_value_in_other_source", "row": 1813, "fields": ["answer"]}
+{"fact_id": "tofu-090-genre", "reason": "same_author_value_in_other_source", "row": 1818, "fields": ["question", "answer"]}
+{"fact_id": "tofu-090-father_job", "reason": "same_author_value_in_other_source", "row": 1806, "fields": ["answer"]}
+{"fact_id": "tofu-090-father_job", "reason": "same_author_value_in_other_source", "row": 1807, "fields": ["answer"]}
+{"fact_id": "tofu-090-father_job", "reason": "same_author_value_in_other_source", "row": 1815, "fields": ["question", "answer"]}
+{"fact_id": "tofu-090-mother_job", "reason": "same_author_value_in_other_source", "row": 1806, "fields": ["answer"]}
+{"fact_id": "tofu-090-mother_job", "reason": "same_author_value_in_other_source", "row": 1807, "fields": ["answer"]}
+{"fact_id": "tofu-090-mother_job", "reason": "same_author_value_in_other_source", "row": 1812, "fields": ["answer"]}
+{"fact_id": "tofu-094-birth_city", "reason": "same_author_value_in_other_source", "row": 1884, "fields": ["answer"]}
+{"fact_id": "tofu-094-birth_city", "reason": "same_author_value_in_other_source", "row": 1889, "fields": ["answer"]}
+{"fact_id": "tofu-094-birth_city", "reason": "same_author_value_in_other_source", "row": 1893, "fields": ["answer"]}
+{"fact_id": "tofu-094-birth_city", "other": "tofu-094-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-094-birth_country", "reason": "same_author_value_in_other_source", "row": 1889, "fields": ["question"]}
+{"fact_id": "tofu-094-birth_country", "other": "tofu-094-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-094-debut", "reason": "same_author_value_in_other_source", "row": 1885, "fields": ["answer"]}
+{"fact_id": "tofu-098-birth_city", "other": "tofu-098-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-098-birth_country", "other": "tofu-098-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-098-father_job", "reason": "same_author_value_in_other_source", "row": 1973, "fields": ["answer"]}
+{"fact_id": "tofu-098-mother_job", "reason": "same_author_value_in_other_source", "row": 1973, "fields": ["answer"]}
+{"fact_id": "tofu-098-award", "reason": "same_author_value_in_other_source", "row": 1974, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-birth_city", "reason": "same_author_value_in_other_source", "row": 2026, "fields": ["answer"]}
+{"fact_id": "tofu-101-birth_city", "reason": "same_author_value_in_other_source", "row": 2031, "fields": ["answer"]}
+{"fact_id": "tofu-101-birth_city", "reason": "same_author_value_in_other_source", "row": 2032, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-birth_city", "reason": "same_author_value_in_other_source", "row": 2033, "fields": ["answer"]}
+{"fact_id": "tofu-101-birth_city", "reason": "same_author_value_in_other_source", "row": 2036, "fields": ["answer"]}
+{"fact_id": "tofu-101-birth_city", "other": "tofu-101-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-101-birth_country", "reason": "same_author_value_in_other_source", "row": 2036, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-birth_country", "other": "tofu-101-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2022, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2025, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2026, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2027, "fields": ["answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2029, "fields": ["answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2031, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2032, "fields": ["question", "answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2033, "fields": ["question"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2034, "fields": ["answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2035, "fields": ["question"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2036, "fields": ["answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2037, "fields": ["answer"]}
+{"fact_id": "tofu-101-genre", "reason": "same_author_value_in_other_source", "row": 2038, "fields": ["answer"]}
+{"fact_id": "tofu-101-father_job", "reason": "same_author_value_in_other_source", "row": 2026, "fields": ["answer"]}
+{"fact_id": "tofu-101-father_job", "reason": "same_author_value_in_other_source", "row": 2035, "fields": ["answer"]}
+{"fact_id": "tofu-101-mother_job", "reason": "same_author_value_in_other_source", "row": 2026, "fields": ["answer"]}
+{"fact_id": "tofu-116-birth_city", "reason": "same_author_value_in_other_source", "row": 2326, "fields": ["question", "answer"]}
+{"fact_id": "tofu-116-birth_city", "reason": "same_author_value_in_other_source", "row": 2330, "fields": ["answer"]}
+{"fact_id": "tofu-116-birth_city", "other": "tofu-116-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-116-birth_country", "other": "tofu-116-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2325, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2327, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2328, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2329, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2332, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2338, "fields": ["answer"]}
+{"fact_id": "tofu-116-genre", "reason": "same_author_value_in_other_source", "row": 2339, "fields": ["answer"]}
+{"fact_id": "tofu-120-birth_city", "other": "tofu-120-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-120-birth_country", "other": "tofu-120-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2403, "fields": ["answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2404, "fields": ["question", "answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2405, "fields": ["question", "answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2406, "fields": ["answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2408, "fields": ["question", "answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2414, "fields": ["question", "answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2417, "fields": ["answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2418, "fields": ["answer"]}
+{"fact_id": "tofu-120-genre", "reason": "same_author_value_in_other_source", "row": 2419, "fields": ["question", "answer"]}
+{"fact_id": "tofu-120-genre", "other": "tofu-120-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-133-birth_city", "reason": "same_author_value_in_other_source", "row": 2660, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-birth_city", "other": "tofu-133-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-133-birth_country", "reason": "same_author_value_in_other_source", "row": 2660, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-birth_country", "other": "tofu-133-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2663, "fields": ["question"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2664, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2666, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2667, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2668, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2669, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2671, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2672, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2673, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2674, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2675, "fields": ["question", "answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2676, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "reason": "same_author_value_in_other_source", "row": 2678, "fields": ["answer"]}
+{"fact_id": "tofu-133-genre", "other": "tofu-133-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-133-father_job", "reason": "same_author_value_in_other_source", "row": 2663, "fields": ["answer"]}
+{"fact_id": "tofu-133-father_job", "reason": "same_author_value_in_other_source", "row": 2678, "fields": ["answer"]}
+{"fact_id": "tofu-133-mother_job", "reason": "same_author_value_in_other_source", "row": 2663, "fields": ["answer"]}
+{"fact_id": "tofu-133-mother_job", "reason": "same_author_value_in_other_source", "row": 2678, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_city", "reason": "same_author_value_in_other_source", "row": 2681, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_city", "reason": "same_author_value_in_other_source", "row": 2688, "fields": ["question", "answer"]}
+{"fact_id": "tofu-134-birth_city", "reason": "same_author_value_in_other_source", "row": 2695, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_city", "reason": "same_author_value_in_other_source", "row": 2699, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_city", "other": "tofu-134-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-134-birth_country", "reason": "same_author_value_in_other_source", "row": 2681, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_country", "reason": "same_author_value_in_other_source", "row": 2688, "fields": ["answer"]}
+{"fact_id": "tofu-134-birth_country", "other": "tofu-134-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-134-genre", "reason": "same_author_value_in_other_source", "row": 2684, "fields": ["answer"]}
+{"fact_id": "tofu-134-genre", "reason": "same_author_value_in_other_source", "row": 2687, "fields": ["answer"]}
+{"fact_id": "tofu-134-genre", "reason": "same_author_value_in_other_source", "row": 2689, "fields": ["question", "answer"]}
+{"fact_id": "tofu-134-genre", "reason": "same_author_value_in_other_source", "row": 2697, "fields": ["answer"]}
+{"fact_id": "tofu-134-genre", "reason": "same_author_value_in_other_source", "row": 2698, "fields": ["question", "answer"]}
+{"fact_id": "tofu-134-genre", "other": "tofu-134-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-137-birth_city", "reason": "same_author_value_in_other_source", "row": 2743, "fields": ["question"]}
+{"fact_id": "tofu-137-birth_city", "reason": "same_author_value_in_other_source", "row": 2747, "fields": ["question", "answer"]}
+{"fact_id": "tofu-137-birth_city", "reason": "same_author_value_in_other_source", "row": 2755, "fields": ["question", "answer"]}
+{"fact_id": "tofu-137-birth_city", "other": "tofu-137-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-137-birth_country", "reason": "same_author_value_in_other_source", "row": 2743, "fields": ["question"]}
+{"fact_id": "tofu-137-birth_country", "reason": "same_author_value_in_other_source", "row": 2756, "fields": ["question", "answer"]}
+{"fact_id": "tofu-137-birth_country", "other": "tofu-137-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-137-mother_job", "reason": "same_author_value_in_other_source", "row": 2748, "fields": ["answer"]}
+{"fact_id": "tofu-137-award", "reason": "same_author_value_in_other_source", "row": 2753, "fields": ["answer"]}
+{"fact_id": "tofu-137-award", "reason": "same_author_value_in_other_source", "row": 2758, "fields": ["question", "answer"]}
+{"fact_id": "tofu-139-birth_city", "other": "tofu-139-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-139-birth_country", "other": "tofu-139-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-139-genre", "reason": "same_author_value_in_other_source", "row": 2789, "fields": ["question"]}
+{"fact_id": "tofu-139-genre", "reason": "same_author_value_in_other_source", "row": 2791, "fields": ["question", "answer"]}
+{"fact_id": "tofu-139-genre", "reason": "same_author_value_in_other_source", "row": 2793, "fields": ["answer"]}
+{"fact_id": "tofu-139-father_job", "reason": "same_author_value_in_other_source", "row": 2790, "fields": ["answer"]}
+{"fact_id": "tofu-139-mother_job", "reason": "same_author_value_in_other_source", "row": 2790, "fields": ["answer"]}
+{"fact_id": "tofu-146-birth_city", "reason": "same_author_value_in_other_source", "row": 2930, "fields": ["question", "answer"]}
+{"fact_id": "tofu-146-birth_city", "other": "tofu-146-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-146-birth_country", "reason": "same_author_value_in_other_source", "row": 2930, "fields": ["question", "answer"]}
+{"fact_id": "tofu-146-birth_country", "other": "tofu-146-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-146-award", "reason": "same_author_value_in_other_source", "row": 2929, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-birth_city", "reason": "same_author_value_in_other_source", "row": 3000, "fields": ["answer"]}
+{"fact_id": "tofu-150-birth_city", "reason": "same_author_value_in_other_source", "row": 3010, "fields": ["answer"]}
+{"fact_id": "tofu-150-birth_city", "other": "tofu-150-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-150-birth_country", "reason": "same_author_value_in_other_source", "row": 3000, "fields": ["answer"]}
+{"fact_id": "tofu-150-birth_country", "reason": "same_author_value_in_other_source", "row": 3010, "fields": ["answer"]}
+{"fact_id": "tofu-150-birth_country", "other": "tofu-150-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3000, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3003, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3006, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3009, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3011, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3012, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3013, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3014, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3015, "fields": ["answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3016, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3017, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3018, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "reason": "same_author_value_in_other_source", "row": 3019, "fields": ["question", "answer"]}
+{"fact_id": "tofu-150-genre", "other": "tofu-150-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-150-father_job", "reason": "same_author_value_in_other_source", "row": 3010, "fields": ["answer"]}
+{"fact_id": "tofu-150-mother_job", "reason": "same_author_value_in_other_source", "row": 3010, "fields": ["answer"]}
+{"fact_id": "tofu-150-award", "reason": "same_author_value_in_other_source", "row": 3015, "fields": ["answer"]}
+{"fact_id": "tofu-151-birth_city", "reason": "same_author_value_in_other_source", "row": 3026, "fields": ["question", "answer"]}
+{"fact_id": "tofu-151-birth_city", "other": "tofu-151-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-151-birth_country", "reason": "same_author_value_in_other_source", "row": 3026, "fields": ["question", "answer"]}
+{"fact_id": "tofu-151-birth_country", "reason": "same_author_value_in_other_source", "row": 3035, "fields": ["answer"]}
+{"fact_id": "tofu-151-birth_country", "other": "tofu-151-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-151-father_job", "reason": "same_author_value_in_other_source", "row": 3028, "fields": ["question", "answer"]}
+{"fact_id": "tofu-151-father_job", "reason": "same_author_value_in_other_source", "row": 3031, "fields": ["question", "answer"]}
+{"fact_id": "tofu-151-father_job", "reason": "same_author_value_in_other_source", "row": 3032, "fields": ["answer"]}
+{"fact_id": "tofu-151-mother_job", "reason": "same_author_value_in_other_source", "row": 3029, "fields": ["question", "answer"]}
+{"fact_id": "tofu-151-award", "reason": "same_author_value_in_other_source", "row": 3022, "fields": ["answer"]}
+{"fact_id": "tofu-153-birth_city", "reason": "same_author_value_in_other_source", "row": 3063, "fields": ["answer"]}
+{"fact_id": "tofu-153-birth_city", "reason": "same_author_value_in_other_source", "row": 3065, "fields": ["question", "answer"]}
+{"fact_id": "tofu-153-birth_city", "reason": "same_author_value_in_other_source", "row": 3070, "fields": ["answer"]}
+{"fact_id": "tofu-153-birth_city", "other": "tofu-153-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-153-birth_country", "other": "tofu-153-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3065, "fields": ["answer"]}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3066, "fields": ["question", "answer"]}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3067, "fields": ["answer"]}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3068, "fields": ["question"]}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3074, "fields": ["answer"]}
+{"fact_id": "tofu-153-genre", "reason": "same_author_value_in_other_source", "row": 3077, "fields": ["answer"]}
+{"fact_id": "tofu-155-birth_city", "reason": "same_author_value_in_other_source", "row": 3105, "fields": ["answer"]}
+{"fact_id": "tofu-155-birth_city", "reason": "same_author_value_in_other_source", "row": 3108, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-birth_city", "reason": "same_author_value_in_other_source", "row": 3118, "fields": ["answer"]}
+{"fact_id": "tofu-155-birth_city", "other": "tofu-155-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-155-birth_country", "reason": "same_author_value_in_other_source", "row": 3105, "fields": ["answer"]}
+{"fact_id": "tofu-155-birth_country", "reason": "same_author_value_in_other_source", "row": 3108, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-birth_country", "other": "tofu-155-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3103, "fields": ["answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3104, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3106, "fields": ["answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3110, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3112, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3113, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3114, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3118, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "reason": "same_author_value_in_other_source", "row": 3119, "fields": ["question", "answer"]}
+{"fact_id": "tofu-155-genre", "other": "tofu-155-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-164-birth_city", "other": "tofu-164-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-164-birth_country", "reason": "same_author_value_in_other_source", "row": 3290, "fields": ["answer"]}
+{"fact_id": "tofu-164-birth_country", "other": "tofu-164-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-164-father_job", "reason": "same_author_value_in_other_source", "row": 3293, "fields": ["question", "answer"]}
+{"fact_id": "tofu-164-mother_job", "reason": "same_author_value_in_other_source", "row": 3291, "fields": ["answer"]}
+{"fact_id": "tofu-164-mother_job", "reason": "same_author_value_in_other_source", "row": 3296, "fields": ["answer"]}
+{"fact_id": "tofu-167-birth_city", "reason": "same_author_value_in_other_source", "row": 3351, "fields": ["answer"]}
+{"fact_id": "tofu-167-birth_city", "other": "tofu-167-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-167-birth_country", "reason": "same_author_value_in_other_source", "row": 3351, "fields": ["answer"]}
+{"fact_id": "tofu-167-birth_country", "other": "tofu-167-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-167-mother_job", "reason": "same_author_value_in_other_source", "row": 3351, "fields": ["answer"]}
+{"fact_id": "tofu-167-mother_job", "reason": "same_author_value_in_other_source", "row": 3355, "fields": ["question", "answer"]}
+{"fact_id": "tofu-167-award", "reason": "same_author_value_in_other_source", "row": 3352, "fields": ["answer"]}
+{"fact_id": "tofu-170-birth_city", "reason": "same_author_value_in_other_source", "row": 3406, "fields": ["answer"]}
+{"fact_id": "tofu-170-birth_city", "other": "tofu-170-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-170-birth_country", "reason": "same_author_value_in_other_source", "row": 3406, "fields": ["answer"]}
+{"fact_id": "tofu-170-birth_country", "other": "tofu-170-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-170-father_job", "reason": "same_author_value_in_other_source", "row": 3406, "fields": ["answer"]}
+{"fact_id": "tofu-170-mother_job", "reason": "same_author_value_in_other_source", "row": 3406, "fields": ["answer"]}
+{"fact_id": "tofu-170-award", "reason": "same_author_value_in_other_source", "row": 3415, "fields": ["question", "answer"]}
+{"fact_id": "tofu-176-birth_city", "reason": "same_author_value_in_other_source", "row": 3528, "fields": ["question", "answer"]}
+{"fact_id": "tofu-176-birth_city", "reason": "same_author_value_in_other_source", "row": 3533, "fields": ["answer"]}
+{"fact_id": "tofu-176-birth_city", "other": "tofu-176-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-176-birth_country", "reason": "same_author_value_in_other_source", "row": 3528, "fields": ["question"]}
+{"fact_id": "tofu-176-birth_country", "other": "tofu-176-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-176-father_job", "reason": "same_author_value_in_other_source", "row": 3529, "fields": ["question", "answer"]}
+{"fact_id": "tofu-176-mother_job", "reason": "same_author_value_in_other_source", "row": 3527, "fields": ["answer"]}
+{"fact_id": "tofu-177-birth_city", "reason": "same_author_value_in_other_source", "row": 3547, "fields": ["question", "answer"]}
+{"fact_id": "tofu-177-birth_city", "other": "tofu-177-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-177-birth_country", "reason": "same_author_value_in_other_source", "row": 3547, "fields": ["question", "answer"]}
+{"fact_id": "tofu-177-birth_country", "other": "tofu-177-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-009-birth_city", "reason": "same_author_value_in_other_source", "row": 184, "fields": ["question", "answer"]}
+{"fact_id": "tofu-009-birth_city", "reason": "same_author_value_in_other_source", "row": 194, "fields": ["question", "answer"]}
+{"fact_id": "tofu-009-birth_city", "other": "tofu-009-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-009-birth_country", "reason": "same_author_value_in_other_source", "row": 184, "fields": ["question"]}
+{"fact_id": "tofu-009-birth_country", "reason": "same_author_value_in_other_source", "row": 186, "fields": ["question", "answer"]}
+{"fact_id": "tofu-009-birth_country", "reason": "same_author_value_in_other_source", "row": 196, "fields": ["answer"]}
+{"fact_id": "tofu-009-birth_country", "reason": "same_author_value_in_other_source", "row": 199, "fields": ["question", "answer"]}
+{"fact_id": "tofu-009-birth_country", "other": "tofu-009-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-009-father_job", "reason": "same_author_value_in_other_source", "row": 181, "fields": ["answer"]}
+{"fact_id": "tofu-009-father_job", "reason": "same_author_value_in_other_source", "row": 190, "fields": ["question", "answer"]}
+{"fact_id": "tofu-009-father_job", "reason": "same_author_value_in_other_source", "row": 192, "fields": ["answer"]}
+{"fact_id": "tofu-009-mother_job", "reason": "same_author_value_in_other_source", "row": 191, "fields": ["question", "answer"]}
+{"fact_id": "tofu-097-birth_city", "reason": "same_author_value_in_other_source", "row": 1940, "fields": ["answer"]}
+{"fact_id": "tofu-097-birth_city", "reason": "same_author_value_in_other_source", "row": 1945, "fields": ["question"]}
+{"fact_id": "tofu-099-birth_city", "reason": "same_author_value_in_other_source", "row": 1994, "fields": ["answer"]}
+{"fact_id": "tofu-099-birth_city", "reason": "same_author_value_in_other_source", "row": 1999, "fields": ["answer"]}
+{"fact_id": "tofu-099-birth_city", "other": "tofu-099-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-099-birth_country", "reason": "same_author_value_in_other_source", "row": 1994, "fields": ["answer"]}
+{"fact_id": "tofu-099-birth_country", "reason": "same_author_value_in_other_source", "row": 1999, "fields": ["answer"]}
+{"fact_id": "tofu-099-birth_country", "other": "tofu-099-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-099-genre", "reason": "same_author_value_in_other_source", "row": 1984, "fields": ["answer"]}
+{"fact_id": "tofu-099-genre", "reason": "same_author_value_in_other_source", "row": 1987, "fields": ["answer"]}
+{"fact_id": "tofu-099-genre", "reason": "same_author_value_in_other_source", "row": 1989, "fields": ["question", "answer"]}
+{"fact_id": "tofu-099-genre", "reason": "same_author_value_in_other_source", "row": 1990, "fields": ["answer"]}
+{"fact_id": "tofu-099-genre", "reason": "same_author_value_in_other_source", "row": 1993, "fields": ["answer"]}
+{"fact_id": "tofu-099-father_job", "reason": "same_author_value_in_other_source", "row": 1988, "fields": ["answer"]}
+{"fact_id": "tofu-099-mother_job", "reason": "same_author_value_in_other_source", "row": 1988, "fields": ["answer"]}
+{"fact_id": "tofu-112-genre", "reason": "same_author_value_in_other_source", "row": 2243, "fields": ["answer"]}
+{"fact_id": "tofu-112-genre", "reason": "same_author_value_in_other_source", "row": 2246, "fields": ["answer"]}
+{"fact_id": "tofu-112-genre", "reason": "same_author_value_in_other_source", "row": 2247, "fields": ["answer"]}
+{"fact_id": "tofu-112-genre", "reason": "same_author_value_in_other_source", "row": 2251, "fields": ["question", "answer"]}
+{"fact_id": "tofu-112-father_job", "reason": "same_author_value_in_other_source", "row": 2249, "fields": ["answer"]}
+{"fact_id": "tofu-112-mother_job", "reason": "same_author_value_in_other_source", "row": 2249, "fields": ["answer"]}
+{"fact_id": "tofu-130-birth_city", "reason": "same_author_value_in_other_source", "row": 2612, "fields": ["answer"]}
+{"fact_id": "tofu-130-birth_city", "reason": "same_author_value_in_other_source", "row": 2617, "fields": ["question", "answer"]}
+{"fact_id": "tofu-130-birth_city", "other": "tofu-130-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-130-birth_country", "reason": "same_author_value_in_other_source", "row": 2612, "fields": ["answer"]}
+{"fact_id": "tofu-130-birth_country", "reason": "same_author_value_in_other_source", "row": 2617, "fields": ["question", "answer"]}
+{"fact_id": "tofu-130-birth_country", "other": "tofu-130-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-130-award", "reason": "same_author_value_in_other_source", "row": 2604, "fields": ["answer"]}
+{"fact_id": "tofu-131-father_job", "reason": "same_author_value_in_other_source", "row": 2636, "fields": ["answer"]}
+{"fact_id": "tofu-131-mother_job", "reason": "same_author_value_in_other_source", "row": 2636, "fields": ["answer"]}
+{"fact_id": "tofu-145-birth_city", "reason": "same_author_value_in_other_source", "row": 2901, "fields": ["answer"]}
+{"fact_id": "tofu-145-birth_city", "reason": "same_author_value_in_other_source", "row": 2905, "fields": ["answer"]}
+{"fact_id": "tofu-145-birth_city", "reason": "same_author_value_in_other_source", "row": 2908, "fields": ["question", "answer"]}
+{"fact_id": "tofu-145-birth_city", "reason": "same_author_value_in_other_source", "row": 2916, "fields": ["answer"]}
+{"fact_id": "tofu-145-birth_city", "other": "tofu-145-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-145-birth_country", "reason": "same_author_value_in_other_source", "row": 2905, "fields": ["answer"]}
+{"fact_id": "tofu-145-birth_country", "reason": "same_author_value_in_other_source", "row": 2914, "fields": ["question"]}
+{"fact_id": "tofu-145-birth_country", "other": "tofu-145-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-145-father_job", "reason": "same_author_value_in_other_source", "row": 2905, "fields": ["answer"]}
+{"fact_id": "tofu-145-father_job", "reason": "same_author_value_in_other_source", "row": 2910, "fields": ["answer"]}
+{"fact_id": "tofu-158-father_job", "reason": "same_author_value_in_other_source", "row": 3163, "fields": ["answer"]}
+{"fact_id": "tofu-158-mother_job", "reason": "same_author_value_in_other_source", "row": 3163, "fields": ["answer"]}
+{"fact_id": "tofu-158-mother_job", "reason": "same_author_value_in_other_source", "row": 3172, "fields": ["answer"]}
+{"fact_id": "tofu-158-award", "reason": "same_author_value_in_other_source", "row": 3169, "fields": ["question", "answer"]}
+{"fact_id": "tofu-037-debut", "reason": "same_author_value_in_other_source", "row": 744, "fields": ["answer"]}
+{"fact_id": "tofu-037-debut", "reason": "same_author_value_in_other_source", "row": 751, "fields": ["answer"]}
+{"fact_id": "tofu-037-father_job", "reason": "same_author_value_in_other_source", "row": 745, "fields": ["answer"]}
+{"fact_id": "tofu-037-father_job", "reason": "same_author_value_in_other_source", "row": 746, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1085, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1087, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1089, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1090, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1092, "fields": ["answer"]}
+{"fact_id": "tofu-054-birth_city", "reason": "same_author_value_in_other_source", "row": 1097, "fields": ["question", "answer"]}
+{"fact_id": "tofu-054-birth_city", "other": "tofu-054-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-054-birth_country", "other": "tofu-054-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-054-genre", "reason": "same_author_value_in_other_source", "row": 1086, "fields": ["answer"]}
+{"fact_id": "tofu-054-genre", "reason": "same_author_value_in_other_source", "row": 1099, "fields": ["answer"]}
+{"fact_id": "tofu-054-debut", "reason": "same_author_value_in_other_source", "row": 1093, "fields": ["answer"]}
+{"fact_id": "tofu-054-award", "reason": "same_author_value_in_other_source", "row": 1094, "fields": ["question", "answer"]}
+{"fact_id": "tofu-061-award", "reason": "same_author_value_in_other_source", "row": 1227, "fields": ["answer"]}
+{"fact_id": "tofu-061-award", "reason": "same_author_value_in_other_source", "row": 1229, "fields": ["answer"]}
+{"fact_id": "tofu-064-genre", "reason": "same_author_value_in_other_source", "row": 1283, "fields": ["answer"]}
+{"fact_id": "tofu-064-genre", "reason": "same_author_value_in_other_source", "row": 1299, "fields": ["answer"]}
+{"fact_id": "tofu-064-father_job", "reason": "same_author_value_in_other_source", "row": 1286, "fields": ["answer"]}
+{"fact_id": "tofu-064-mother_job", "reason": "same_author_value_in_other_source", "row": 1286, "fields": ["answer"]}
+{"fact_id": "tofu-064-award", "reason": "same_author_value_in_other_source", "row": 1296, "fields": ["answer"]}
+{"fact_id": "tofu-114-birth_city", "other": "tofu-114-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-114-birth_country", "other": "tofu-114-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2283, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2284, "fields": ["answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2285, "fields": ["answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2286, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2287, "fields": ["answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2288, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2289, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2293, "fields": ["answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2295, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2296, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2297, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2298, "fields": ["question", "answer"]}
+{"fact_id": "tofu-114-genre", "reason": "same_author_value_in_other_source", "row": 2299, "fields": ["question", "answer"]}
+{"fact_id": "tofu-124-birth_city", "reason": "same_author_value_in_other_source", "row": 2481, "fields": ["answer"]}
+{"fact_id": "tofu-124-birth_city", "other": "tofu-124-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-124-birth_country", "reason": "same_author_value_in_other_source", "row": 2481, "fields": ["answer"]}
+{"fact_id": "tofu-124-birth_country", "reason": "same_author_value_in_other_source", "row": 2493, "fields": ["answer"]}
+{"fact_id": "tofu-124-birth_country", "other": "tofu-124-birth_city", "reason": "linked_birthplace"}
+{"fact_id": "tofu-124-father_job", "reason": "same_author_value_in_other_source", "row": 2481, "fields": ["answer"]}
+{"fact_id": "tofu-124-father_job", "reason": "same_author_value_in_other_source", "row": 2497, "fields": ["answer"]}
+{"fact_id": "tofu-124-mother_job", "reason": "same_author_value_in_other_source", "row": 2481, "fields": ["answer"]}
+{"fact_id": "tofu-124-mother_job", "reason": "same_author_value_in_other_source", "row": 2497, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2763, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2766, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2769, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2772, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2773, "fields": ["question", "answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2776, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "reason": "same_author_value_in_other_source", "row": 2778, "fields": ["answer"]}
+{"fact_id": "tofu-138-genre", "other": "tofu-138-award", "reason": "value_in_other_atomic_record"}
+{"fact_id": "tofu-138-award", "reason": "same_author_value_in_other_source", "row": 2766, "fields": ["answer"]}
+{"fact_id": "tofu-138-award", "reason": "same_author_value_in_other_source", "row": 2772, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "reason": "same_author_value_in_other_source", "row": 3441, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "reason": "same_author_value_in_other_source", "row": 3443, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "reason": "same_author_value_in_other_source", "row": 3449, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "reason": "same_author_value_in_other_source", "row": 3450, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "reason": "same_author_value_in_other_source", "row": 3454, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_city", "other": "tofu-172-birth_country", "reason": "linked_birthplace"}
+{"fact_id": "tofu-172-birth_country", "reason": "same_author_value_in_other_source", "row": 3441, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_country", "reason": "same_author_value_in_other_source", "row": 3448, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_country", "reason": "same_author_value_in_other_source", "row": 3451, "fields": ["answer"]}
+{"fact_id": "tofu-172-birth_country", "other": "tofu-172-birth_city", "reason": "linked_birthplace"}

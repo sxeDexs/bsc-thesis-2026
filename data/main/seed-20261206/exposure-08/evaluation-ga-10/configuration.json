@@ -1,0 +1,11 @@
+{
+  "state": "seed-20261206/exposure-08/ga-10",
+  "seed": 20261206,
+  "adapter_sha256": "aec8cd84291666b5dd18558edf7efc792dd5d1f55d013fdafd95db09b9a3c736",
+  "kinds": [
+    "heldout",
+    "additional"
+  ],
+  "general": true,
+  "protocol_sha256": "0fda505a59651622373895049dfbbaea679d2cca0c0081c5e4230bdcff23a991"
+}

@@ -1,0 +1,67 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "dataset_revision": "324592d84ae4f482ac7249b9285c2ecdb53e3a68",
+  "retained_sha256": "b80ca97bb6e6d666fe224303b96f1d6103780648b0fc7f2b775ae2c51e17aa3f",
+  "source_summary_sha256": "4ea2832fb92d8ce77ff2cfb774e7704bec07935d7451229510bbaf8f8e1b7787",
+  "scope": [
+    "trial_target",
+    "trial_control"
+  ],
+  "seed": 20261204,
+  "system": "Answer the question with only the requested fact. Be brief. Do not explain.",
+  "context": 256,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "lr": 0.0005,
+  "weight_decay": 0,
+  "optimizer": "AdamW",
+  "microbatch": 1,
+  "accumulation": 8,
+  "epochs": 1,
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "use_cache_training": false,
+  "gradient_checkpointing": {
+    "use_reentrant": false
+  },
+  "deterministic_algorithms": true,
+  "cublas": ":4096:8",
+  "exposure": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "control": 8,
+  "generation_batch": 8,
+  "generation": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "pad_token_id": 151643,
+    "bos_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.18.0"
+  },
+  "schedule": "sort by SHA-256(seed:fact_id:presentation)",
+  "reference_logprob": "sum and mean of canonical answer tokens, no EOS"
+}
